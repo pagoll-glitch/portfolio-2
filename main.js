@@ -508,6 +508,28 @@
   }
 
   // --------------------------------------------------------------------------
+  // 11. NAV BRAND CLICK (Reload if already on front page)
+  // --------------------------------------------------------------------------
+  function initBrandReload() {
+    const brandLinks = document.querySelectorAll('.nav-brand');
+    brandLinks.forEach(brand => {
+      brand.addEventListener('click', e => {
+        const path = window.location.pathname;
+        const isHomePage = path.endsWith('index.html') || 
+                           path === '/' || 
+                           path.endsWith('/portfolio-2/') || 
+                           path.endsWith('/portfolio-2') ||
+                           path === '';
+        if (isHomePage) {
+          e.preventDefault();
+          window.location.href = 'index.html';
+          window.location.reload();
+        }
+      });
+    });
+  }
+
+  // --------------------------------------------------------------------------
   // INITIALIZE ON DOM READY
   // --------------------------------------------------------------------------
   document.addEventListener('DOMContentLoaded', () => {
@@ -518,6 +540,7 @@
     initTimelineAccordion();
     initEnvelope();
     initScrollReveal();
+    initBrandReload();
   });
 })();
 
