@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyPulse Case Study — Sara Kottawar</title>
+  <meta name="description"
+    content="StudyPulse Case Study: An interactive campus focus utility and Pomodoro timer engineered by Sara Kottawar for students at Newton School of Technology.">
+
+  <!-- Typography & Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Italiana&family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Mrs+Saint+Delafield&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="board">
+
+    <!-- Magazine Top Ribbon -->
+    <aside class="edition-strip">
+      <span>N° 08 &bull; CASE STUDY &bull; PRODUCT UTILITY</span>
+      <span>LAB PROTOTYPE 04 &bull; STUDYPULSE CAMPUS FOCUS</span>
+      <span>NEWTON SCHOOL OF TECHNOLOGY &bull; 2026–2030</span>
+    </aside>
+
+    <!-- Top Navigation Bar -->
+    <nav class="nav-bar">
+      <a href="index.html" class="nav-brand" style="text-decoration:none;">
+        <span class="flower">✦</span> SARA KOTTAWAR
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="projects.html" class="active-link">Projects</a></li>
+        <li><a href="journey.html">My Journey</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn audio-btn" id="themeToggleBtn" title="Toggle Light / Dark Mode" aria-label="Toggle Light / Dark Mode">
+          <span class="theme-icon">☀️</span> Theme
+        </button>
+        <button class="audio-btn" id="parisChimeBtn" title="Play gentle Parisian harmonic chime">
+          <span>♫</span> Chime
+        </button>
+        <button class="copy-email-nav" data-copy="kottawarsara@gmail.com" title="Copy email address">
+          <span>✉</span> Copy Email
+        </button>
+      </div>
+    </nav>
+
+    <!-- Breadcrumb Bar -->
+    <div class="page-top-nav-bar">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="crumb-sep">/</span>
+        <a href="projects.html">Projects</a>
+        <span class="crumb-sep">/</span>
+        <span class="crumb-current">StudyPulse</span>
+      </nav>
+      <a href="projects.html" class="back-link">&larr; Back to Projects Hub</a>
+    </div>
+
+    <!-- Hero Banner -->
+    <header class="case-hero-banner reveal">
+      <span class="case-badge-pill">Lab Prototype 04 &bull; Student Focus Utility</span>
+      <h1 class="case-title">StudyPulse &bull; <em>Defeating Procrastination Through Flow</em></h1>
+      <p class="case-subtitle">
+        A distraction-free web utility combining configurable Pomodoro cycles, interactive sprint checklists,
+        and gentle Web Audio chimes designed for late-night engineering sessions at Newton School of Technology.
+      </p>
+    </header>
+
+    <!-- Project Metadata Strip -->
+    <div class="case-meta-grid reveal">
+      <div class="case-meta-item">
+        <span class="case-meta-label">Project Role</span>
+        <span class="case-meta-value">Concept, UX &amp; Frontend Code</span>
+      </div>
+      <div class="case-meta-item">
+        <span class="case-meta-label">Timeline</span>
+        <span class="case-meta-value">First Year &bull; 2026</span>
+      </div>
+      <div class="case-meta-item">
+        <span class="case-meta-label">Key Stack</span>
+        <span class="case-meta-value">Vanilla JS, Web Audio API, CSS Grid</span>
+      </div>
+      <div class="case-meta-item">
+        <span class="case-meta-label">Institution</span>
+        <span class="case-meta-value">Newton School of Technology</span>
+      </div>
+    </div>
+
+    <!-- Main Two-Column Layout -->
+    <div class="layout-grid">
+
+      <!-- Left Column: Problem, Solution & Embedded Live Timer -->
+      <div class="col col-left">
+
+        <!-- 1. The Problem -->
+        <section class="case-section-box reveal">
+          <h3>The Problem &bull; Campus Attention Fragmentation</h3>
+          <p>
+            Between coursework deadlines, hackathon prep, and the endless digital notifications of college life,
+            freshmen often find themselves multitasking erratically—sitting at a desk for five hours while only accomplishing thirty minutes of true deep work.
+          </p>
+          <p>
+            Most commercial timer apps are bloated with ads, complex account requirements, and noisy push notifications that defeat their own purpose.
+          </p>
+        </section>
+
+        <!-- 2. The Solution -->
+        <section class="case-section-box reveal">
+          <h3>The Solution &bull; Pure Aesthetic Discipline</h3>
+          <p>
+            <strong>StudyPulse</strong> takes the opposite approach: zero accounts, instantaneous loading (&lt;100ms),
+            and an editorial Parisian interface that feels calming to look at.
+          </p>
+          <p>
+            Students select their sprint rhythm (25m Deep Work, 5m Short Break, or 45m Deep Code), check off their active campus assignments,
+            and hear a soft harmonic chime when their session concludes.
+          </p>
+
+          <!-- Embedded Live Timer Box -->
+          <div class="pomodoro-box" style="margin-top: 1.5rem;">
+            <div class="pomodoro-modes">
+              <button class="pomodoro-mode-btn active" data-mode="work" onclick="setPomodoroMode('work')">25m Deep Study</button>
+              <button class="pomodoro-mode-btn" data-mode="short" onclick="setPomodoroMode('short')">5m Short Break</button>
+              <button class="pomodoro-mode-btn" data-mode="code" onclick="setPomodoroMode('code')">45m Deep Code</button>
+            </div>
+
+            <div class="pomodoro-display-wrap">
+              <div class="pomodoro-display" id="pomodoroDisplay">25:00</div>
+              <span class="pomodoro-status" id="pomodoroStatus">Session Active &bull; Focus Mode</span>
+            </div>
+
+            <div class="pomodoro-controls">
+              <button class="letter-btn letter-btn-primary" id="pomodoroStartBtn" onclick="startPomodoro()">
+                <span>▶</span> Start Timer
+              </button>
+              <button class="letter-btn letter-btn-primary" id="pomodoroPauseBtn" onclick="pausePomodoro()" style="display: none;">
+                <span>⏸</span> Pause
+              </button>
+              <button class="letter-btn letter-btn-secondary" onclick="resetPomodoro()">
+                <span>↺</span> Reset
+              </button>
+              <button class="letter-btn letter-btn-secondary" onclick="playParisChime()">
+                <span>♫</span> Play Chime
+              </button>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Right Column: Key Features, Tech Stack & Learnings -->
+      <div class="col col-right">
+
+        <!-- Key Features -->
+        <section class="case-section-box reveal">
+          <h3>Key Features</h3>
+          <ul style="list-style: none; padding-left: 0; display: flex; flex-direction: column; gap: 10px; font-size: 0.92rem; color: var(--charcoal);">
+            <li>✦ <strong>Multi-Mode Intervals:</strong> 25m classic Pomodoro, 5m restorative breathers, and 45m extended coding blocks.</li>
+            <li>✦ <strong>Synthesized Audio Chimes:</strong> Generates gentle harmonic frequencies on-the-fly using the native Web Audio API—no external audio files needed.</li>
+            <li>✦ <strong>Sprint Task Board:</strong> Real-time interactive checklist to maintain visibility on active coding sprints.</li>
+            <li>✦ <strong>Night Mode Optimized:</strong> Deep midnight plum backgrounds ensure your eyes stay relaxed during 2 AM hostel study sessions.</li>
+          </ul>
+        </section>
+
+        <!-- Technologies Used -->
+        <section class="case-section-box reveal">
+          <h3>Technologies Used</h3>
+          <div class="tech-tag-row">
+            <span class="tech-tag-pill">Vanilla JavaScript (ES6+)</span>
+            <span class="tech-tag-pill">Web Audio API</span>
+            <span class="tech-tag-pill">CSS Grid &amp; Variables</span>
+            <span class="tech-tag-pill">Zero Dependencies</span>
+            <span class="tech-tag-pill">Local State Management</span>
+          </div>
+        </section>
+
+        <!-- Learnings -->
+        <section class="panel panel-rose reveal">
+          <div class="panel-head">
+            <h2 class="panel-title">What I Learned</h2>
+            <span class="panel-label">Design &amp; Engineering Reflection</span>
+          </div>
+
+          <div style="font-size: 0.92rem; line-height: 1.65; color: var(--charcoal); display: flex; flex-direction: column; gap: 10px;">
+            <p>
+              <strong>1. Timing precision in JavaScript:</strong> Handling setInterval drift and building smooth timer state transitions taught me how asynchronous event loops behave in the browser.
+            </p>
+            <p>
+              <strong>2. Web Audio synthesis:</strong> Generating pleasant sine and triangle wave harmonics via <code>AudioContext</code> was an exhilarating discovery in how code can produce music.
+            </p>
+            <p>
+              <strong>3. Designing for oneself first:</strong> Building something I genuinely rely on every night for Newton School of Technology assignments made the design process deeply intuitive.
+            </p>
+          </div>
+        </section>
+
+        <!-- Navigation Footer -->
+        <div class="project-nav-footer">
+          <a href="projects.html" class="project-nav-btn">&larr; Back to Projects</a>
+          <a href="project-urbanpulse.html" class="project-nav-btn">UrbanPulse AI &rarr;</a>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Carte Postale Footer -->
+    <footer class="postcard-footer reveal">
+      <div class="postcard-layout">
+        <div class="postcard-left">
+          <h2>Stay In The Flow</h2>
+          <p class="postcard-lead">
+            Great software is built one focused 25-minute sprint at a time.
+          </p>
+          <p class="postcard-meta-note">
+            Sara Kottawar &bull; Newton School of Technology &bull; kottawarsara@gmail.com
+          </p>
+        </div>
+
+        <div class="postcard-right">
+          <div class="postcard-actions">
+            <a href="mailto:kottawarsara@gmail.com" class="postcard-email-link">kottawarsara@gmail.com</a>
+            <button class="copy-email-nav" data-copy="kottawarsara@gmail.com">Copy Email Address</button>
+          </div>
+          <div class="postcard-socials">
+            <a href="https://github.com/pagoll-glitch" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="contact.html">Say Bonjour ↗</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Portfolio Core Engine -->
+  <script src="main.js"></script>
+</body>
+
+</html>

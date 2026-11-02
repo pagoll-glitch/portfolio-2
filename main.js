@@ -367,10 +367,108 @@
     }
   };
 
+  // --------------------------------------------------------------------------
+  // 9b. STUDYPULSE FOCUS LAB & POMODORO TIMER ENGINE
+  // --------------------------------------------------------------------------
+  let pomodoroInterval = null;
+  let pomodoroSecondsLeft = 25 * 60;
+  let pomodoroIsRunning = false;
+  let currentMode = 'work';
+
+  const pomodoroTimes = {
+    work: 25 * 60,
+    short: 5 * 60,
+    code: 45 * 60
+  };
+
+  window.openStudyPulseModal = function () {
+    const modal = document.getElementById('studyPulseModal');
+    if (modal) {
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      updatePomodoroDisplay();
+    }
+  };
+
+  window.closeStudyPulseModal = function () {
+    const modal = document.getElementById('studyPulseModal');
+    if (modal) {
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+  };
+
+  window.setPomodoroMode = function (mode) {
+    if (!pomodoroTimes[mode]) return;
+    currentMode = mode;
+    window.pausePomodoro();
+    pomodoroSecondsLeft = pomodoroTimes[mode];
+    updatePomodoroDisplay();
+
+    const statusMap = {
+      work: 'Session Active • Deep Study Mode',
+      short: 'Relax & Recharge • Short Break Mode',
+      code: 'Locked In • Deep Engineering Mode'
+    };
+    const statusEl = document.getElementById('pomodoroStatus');
+    if (statusEl) statusEl.textContent = statusMap[mode] || 'Focus Active';
+
+    document.querySelectorAll('.pomodoro-mode-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.getAttribute('data-mode') === mode);
+    });
+  };
+
+  window.startPomodoro = function () {
+    if (pomodoroIsRunning) return;
+    pomodoroIsRunning = true;
+    updateTimerButtonStates();
+
+    pomodoroInterval = setInterval(() => {
+      if (pomodoroSecondsLeft > 0) {
+        pomodoroSecondsLeft--;
+        updatePomodoroDisplay();
+      } else {
+        window.pausePomodoro();
+        if (typeof window.playParisChime === 'function') window.playParisChime();
+        showToast('StudyPulse Focus Session Complete! Bien joué!');
+      }
+    }, 1000);
+  };
+
+  window.pausePomodoro = function () {
+    pomodoroIsRunning = false;
+    clearInterval(pomodoroInterval);
+    updateTimerButtonStates();
+  };
+
+  window.resetPomodoro = function () {
+    window.pausePomodoro();
+    pomodoroSecondsLeft = pomodoroTimes[currentMode];
+    updatePomodoroDisplay();
+  };
+
+  function updatePomodoroDisplay() {
+    const display = document.getElementById('pomodoroDisplay');
+    if (!display) return;
+    const mins = Math.floor(pomodoroSecondsLeft / 60);
+    const secs = pomodoroSecondsLeft % 60;
+    display.textContent = `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
+  }
+
+  function updateTimerButtonStates() {
+    const startBtn = document.getElementById('pomodoroStartBtn');
+    const pauseBtn = document.getElementById('pomodoroPauseBtn');
+    if (startBtn && pauseBtn) {
+      startBtn.style.display = pomodoroIsRunning ? 'none' : 'inline-flex';
+      pauseBtn.style.display = pomodoroIsRunning ? 'inline-flex' : 'none';
+    }
+  }
+
   // Close modals on Escape key or backdrop click
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') {
       window.closeDemoModal();
+      window.closeStudyPulseModal();
       closeLightbox();
     }
   });
@@ -379,6 +477,13 @@
   if (demoModal) {
     demoModal.addEventListener('click', e => {
       if (e.target === demoModal) window.closeDemoModal();
+    });
+  }
+
+  const studyPulseModal = document.getElementById('studyPulseModal');
+  if (studyPulseModal) {
+    studyPulseModal.addEventListener('click', e => {
+      if (e.target === studyPulseModal) window.closeStudyPulseModal();
     });
   }
 
