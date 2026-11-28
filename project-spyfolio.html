@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spyfolio — CoNSTruct 2.0 Hackathon Case Study | Sara Kottawar</title>
+  <meta name="description"
+    content="Spyfolio case study: AI-powered competitor research and brand monitoring platform developed at CoNSTruct 2.0 Product × AI Hackathon.">
+
+  <!-- Typography & Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Italiana&family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Mrs+Saint+Delafield&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="board">
+
+    <!-- Magazine Top Ribbon -->
+    <aside class="edition-strip">
+      <span>N° 10 &bull; PRODUCT &amp; AI HACKATHON</span>
+      <span>CONSTRUCT 2.0 &bull; SPYFOLIO COMPETITIVE INTELLIGENCE</span>
+      <span>NEWTON SCHOOL OF TECHNOLOGY &bull; 2026–2030</span>
+    </aside>
+
+    <!-- Top Navigation Bar -->
+    <nav class="nav-bar" aria-label="Main Navigation">
+      <a href="index.html" class="nav-brand" style="text-decoration:none; cursor:pointer;" title="Sara Kottawar • Reload Home">
+        <span class="flower">✦</span> SARA KOTTAWAR
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="projects.html" class="active-link">Projects</a></li>
+        <li><a href="sai-contributions.html">S&AI Contributions</a></li>
+        <li><a href="journey.html">Education</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn audio-btn" id="themeToggleBtn" title="Toggle Light / Dark Mode" aria-label="Toggle Light / Dark Mode">
+          <span class="theme-icon">☀️</span> Theme
+        </button>
+        <button class="audio-btn" id="parisChimeBtn" title="Play gentle Parisian harmonic chime">
+          <span>♫</span> Chime
+        </button>
+        <button class="copy-email-nav" data-copy="kottawarsara@gmail.com" title="Copy email address">
+          <span>✉</span> Copy Email
+        </button>
+      </div>
+    </nav>
+
+    <!-- Breadcrumb Bar -->
+    <div class="page-top-nav-bar">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="crumb-sep">/</span>
+        <a href="projects.html">Projects</a>
+        <span class="crumb-sep">/</span>
+        <span class="crumb-current">Spyfolio &bull; CoNSTruct 2.0</span>
+      </nav>
+      <a href="projects.html" class="back-link">&larr; Back to Projects Hub</a>
+    </div>
+
+    <!-- Hero Banner -->
+    <header class="case-hero-banner reveal">
+      <span class="case-badge-pill">Project 05 &bull; CoNSTruct 2.0 — Product × AI Hackathon</span>
+      <h1 class="case-title">Spyfolio &bull; <em>AI Competitor Intelligence &amp; Brand Monitoring</em></h1>
+      <p class="case-subtitle">
+        A market research and competitive intelligence engine for SaaS founders and product teams.
+        Users input a company website to discover market rivals, generate grounded positioning profiles, and track public pricing changes.
+      </p>
+    </header>
+
+    <!-- Project Metadata Strip -->
+    <div class="case-meta-grid reveal">
+      <div class="case-meta-item">
+        <span class="case-meta-label">Competition</span>
+        <span class="case-meta-value">CoNSTruct 2.0 — Product × AI Hackathon</span>
+      </div>
+      <div class="case-meta-item">
+        <span class="case-meta-label">My Verified Role</span>
+        <span class="case-meta-value">UI/UX &amp; Brand Design</span>
+      </div>
+      <div class="case-meta-item">
+        <span class="case-meta-label">Live Platform</span>
+        <span class="case-meta-value">
+          <a href="https://spyfolio.tech" target="_blank" rel="noopener" style="color:var(--champagne-gold); text-decoration:none;">spyfolio.tech ↗</a>
+        </span>
+      </div>
+      <div class="case-meta-item">
+        <span class="case-meta-label">Team Structure</span>
+        <span class="case-meta-value">5 Members (Cross-Functional)</span>
+      </div>
+    </div>
+
+    <!-- Quick External Links Bar -->
+    <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 1.5rem;">
+      <a href="https://spyfolio.tech" target="_blank" rel="noopener" class="back-link">
+        <span>🌐</span> Visit Spyfolio Live Platform ↗
+      </a>
+      <a href="projects.html" class="back-link">
+        <span>📂</span> Return to Projects Hub &rarr;
+      </a>
+    </div>
+
+    <!-- Main Two-Column Layout -->
+    <div class="layout-grid">
+
+      <!-- Left Column: Problem, Product Architecture & Core Capabilities -->
+      <div class="col col-left">
+
+        <!-- 1. The Problem Statement -->
+        <section class="case-section-box reveal">
+          <h3>1. Problem Statement</h3>
+          <p>
+            For startups and software product teams, competitor research is traditionally exhausting and haphazard.
+            Founders manually check competitors' websites, miss subtle pricing tier changes, fail to track feature launches,
+            and lack unified visibility into market sentiment shifts. By the time a competitor alters their positioning,
+            teams find themselves blindsided.
+          </p>
+        </section>
+
+        <!-- 2. What Spyfolio Does -->
+        <section class="case-section-box reveal">
+          <h3>2. The Platform Solution</h3>
+          <p>
+            <strong>Spyfolio</strong> automates competitive surveillance through an AI-driven workflow.
+            Upon entering a company URL, the platform analyzes public pages and delivers actionable intelligence:
+          </p>
+          <ul style="list-style: none; padding-left: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.9rem; color: var(--charcoal); margin-top: 10px;">
+            <li>✦ <strong>Competitor Discovery:</strong> Identifies direct and alternative competitors in the company's niche.</li>
+            <li>✦ <strong>Company Brain Profile:</strong> Synthesizes positioning, target demographics, and product offerings.</li>
+            <li>✦ <strong>Grounded Pricing Comparison:</strong> Side-by-side comparisons of seat limits, features, and billing tiers backed by direct source citations.</li>
+            <li>✦ <strong>Automated Monitoring:</strong> Tracks messaging changes and dispatches updated alerts every 48 hours.</li>
+            <li>✦ <strong>Sentiment &amp; Mention Tracking:</strong> Monitors public brand keywords, reception, and product announcements.</li>
+          </ul>
+        </section>
+
+        <!-- 3. Team Rubric Roster -->
+        <section class="panel panel-lav reveal">
+          <div class="panel-head">
+            <h2 class="panel-title">3. Hackathon Team Roster</h2>
+            <span class="panel-label">CoNSTruct 2.0 Collaboration</span>
+          </div>
+
+          <div class="team-roster-grid">
+            <div class="team-member-card">
+              <b>Yash</b>
+              <span>Product &amp; Strategy</span>
+            </div>
+            <div class="team-member-card">
+              <b>Ankit</b>
+              <span>AI &amp; Backend Dev</span>
+            </div>
+            <div class="team-member-card">
+              <b>Harsh</b>
+              <span>Frontend Dev</span>
+            </div>
+            <div class="team-member-card" style="border: 2px solid var(--champagne-gold); background: rgba(201, 172, 123, 0.15);">
+              <b>Sara Kottawar</b>
+              <span>UI/UX &amp; Brand Design</span>
+            </div>
+            <div class="team-member-card">
+              <b>Aditya</b>
+              <span>Testing &amp; Marketing</span>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Right Column: My Contribution, UX Approach & Learnings -->
+      <div class="col col-right">
+
+        <!-- 4. My Individual Contribution -->
+        <section class="panel panel-rose reveal">
+          <div class="panel-head">
+            <h2 class="panel-title">4. My Contribution</h2>
+            <span class="panel-label">Lead UI/UX &amp; Brand Designer</span>
+          </div>
+
+          <div class="project-contribution-callout" style="border-left:none; padding:0; background:none;">
+            <p>
+              In strict accordance with my actual role during CoNSTruct 2.0:
+            </p>
+            <ul style="list-style: none; padding-left: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.9rem; margin-top: 8px;">
+              <li>✦ <strong>Brand Identity &amp; Visual Direction:</strong> Created Spyfolio's brand system, logo concepts, typography hierarchy, and color palettes suited for a data-dense intelligence dashboard.</li>
+              <li>✦ <strong>User Flow &amp; Onboarding UX:</strong> Designed the step-by-step user journey from entering a company URL to receiving side-by-side competitor breakdowns.</li>
+              <li>✦ <strong>Competitor Comparison Matrices:</strong> Wireframed clean, readable desktop tables allowing users to effortlessly compare complex pricing and seat tier limits.</li>
+              <li>✦ <strong>Collaborative Prototyping:</strong> Handed off responsive component specifications to Harsh (Frontend) and aligned with Yash (Product Strategy) on user journey priorities.</li>
+            </ul>
+            <p style="font-size: 0.8rem; color: var(--dusty-rose); margin-top: 10px;">
+              <em>Verified integrity note: I served as the UI/UX &amp; Brand Designer; backend AI integration and frontend software development were executed by team engineers Ankit and Harsh.</em>
+            </p>
+          </div>
+        </section>
+
+        <!-- 5. Technology Ecosystem -->
+        <section class="case-section-box reveal">
+          <h3>5. Platform Ecosystem</h3>
+          <div class="tech-tag-row">
+            <span class="tech-tag-pill">UI/UX Wireframing</span>
+            <span class="tech-tag-pill">Figma Design System</span>
+            <span class="tech-tag-pill">Competitor Intelligence</span>
+            <span class="tech-tag-pill">Automated Crawling</span>
+            <span class="tech-tag-pill">LLM Information Extraction</span>
+          </div>
+        </section>
+
+        <!-- 6. Navigation Footer -->
+        <div class="project-nav-footer">
+          <a href="project-dream-vacation.html" class="project-nav-btn">&larr; Previous: My Dream Vacation</a>
+          <a href="projects.html" class="project-nav-btn">All 5 Projects &rarr;</a>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Carte Postale Footer -->
+    <footer id="contact" class="postcard-footer reveal">
+      <div class="postcard-layout">
+        <div class="postcard-left">
+          <h2>CoNSTruct 2.0 Hackathon</h2>
+          <p class="postcard-lead">
+            Spyfolio was designed and built during the Product × AI Hackathon at Newton School of Technology.
+          </p>
+          <p class="postcard-meta-note">
+            Newton School of Technology &bull; Sara Kottawar &bull; kottawarsara@gmail.com
+          </p>
+        </div>
+
+        <div class="postcard-right">
+          <div class="postcard-actions">
+            <a href="mailto:kottawarsara@gmail.com" class="postcard-email-link">kottawarsara@gmail.com</a>
+            <button class="copy-email-nav" data-copy="kottawarsara@gmail.com">Copy Email Address</button>
+          </div>
+          <div class="postcard-socials">
+            <a href="https://github.com/pagoll-glitch" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/sara-kottawar-a11650429/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a href="contact.html">Say Bonjour ↗</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Portfolio Core Engine -->
+  <script src="main.js"></script>
+</body>
+
+</html>

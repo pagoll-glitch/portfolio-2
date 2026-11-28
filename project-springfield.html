@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Springfield — Smart India Hackathon Case Study | Sara Kottawar</title>
+  <meta name="description"
+    content="Springfield case study: Smart India Hackathon civic infrastructure and geospatial urban analytics platform.">
+
+  <!-- Typography & Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Italiana&family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Mrs+Saint+Delafield&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="board">
+
+    <!-- Magazine Top Ribbon -->
+    <aside class="edition-strip">
+      <span>N° 09 &bull; HACKATHON CASE STUDY</span>
+      <span>SMART INDIA HACKATHON (SIH) &bull; SPRINGFIELD</span>
+      <span>NEWTON SCHOOL OF TECHNOLOGY &bull; 2026–2030</span>
+    </aside>
+
+    <!-- Top Navigation Bar -->
+    <nav class="nav-bar" aria-label="Main Navigation">
+      <a href="index.html" class="nav-brand" style="text-decoration:none; cursor:pointer;" title="Sara Kottawar • Reload Home">
+        <span class="flower">✦</span> SARA KOTTAWAR
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="projects.html" class="active-link">Projects</a></li>
+        <li><a href="sai-contributions.html">S&AI Contributions</a></li>
+        <li><a href="journey.html">Education</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn audio-btn" id="themeToggleBtn" title="Toggle Light / Dark Mode" aria-label="Toggle Light / Dark Mode">
+          <span class="theme-icon">☀️</span> Theme
+        </button>
+        <button class="audio-btn" id="parisChimeBtn" title="Play gentle Parisian harmonic chime">
+          <span>♫</span> Chime
+        </button>
+        <button class="copy-email-nav" data-copy="kottawarsara@gmail.com" title="Copy email address">
+          <span>✉</span> Copy Email
+        </button>
+      </div>
+    </nav>
+
+    <!-- Breadcrumb Bar -->
+    <div class="page-top-nav-bar">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="crumb-sep">/</span>
+        <a href="projects.html">Projects</a>
+        <span class="crumb-sep">/</span>
+        <span class="crumb-current">Springfield &bull; SIH</span>
+      </nav>
+      <a href="projects.html" class="back-link">&larr; Back to Projects Hub</a>
+    </div>
+
+    <!-- Hero Banner -->
+    <header class="case-hero-banner reveal">
+      <div class="sih-badge-banner" style="margin-bottom: 1.2rem;">
+        <div class="sih-badge-left">
+          <div class="sih-badge-titles">
+            <h4>Smart India Hackathon (SIH)</h4>
+            <span>Project Entry 02 &bull; Springfield Civic Explorer</span>
+          </div>
+        </div>
+        <img src="assets/sih/sih2026-logo.png" alt="SIH Official Logo" style="height: 42px; width: auto; object-fit: contain;">
+      </div>
+
+      <h1 class="case-title">Springfield &bull; <em>Geospatial Civic Analytics</em></h1>
+      <p class="case-subtitle">
+        An interactive urban spatial visualization platform built for the Smart India Hackathon, enabling municipal
+        inspectors and urban planners to navigate district telemetry, infrastructure assets, and incident metrics in real time.
+      </p>
+    </header>
+
+    <!-- Project Metadata Strip -->
+    <div class="case-meta-grid reveal">
+      <div class="case-meta-item">
+        <span class="case-meta-label">Competition</span>
+        <span class="case-meta-value">Smart India Hackathon (SIH)</span>
+      </div>
+      <div class="case-meta-item">
+        <span class="case-meta-label">Project Role</span>
+        <span class="case-meta-value">UI/UX Flows &amp; Documentation</span>
+      </div>
+      <div class="case-meta-item">
+        <span class="case-meta-label">Live Deployment</span>
+        <span class="case-meta-value">
+          <a href="https://temporary-brisk-obsidian-qw0u4lf.vercel.app/explorer" target="_blank" rel="noopener" style="color:var(--champagne-gold); text-decoration:none;">Vercel Explorer App ↗</a>
+        </span>
+      </div>
+      <div class="case-meta-item">
+        <span class="case-meta-label">Repository Status</span>
+        <span class="case-meta-value">Private Team Repository</span>
+      </div>
+    </div>
+
+    <!-- Quick External Links Bar -->
+    <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 1.5rem;">
+      <a href="https://temporary-brisk-obsidian-qw0u4lf.vercel.app/explorer" target="_blank" rel="noopener" class="back-link">
+        <span>🌐</span> Launch Springfield Explorer ↗
+      </a>
+      <a href="projects.html" class="back-link">
+        <span>📂</span> View All 5 Projects &rarr;
+      </a>
+    </div>
+
+    <!-- Main Two-Column Layout -->
+    <div class="layout-grid">
+
+      <!-- Left Column: Problem, Solution & Architecture -->
+      <div class="col col-left">
+
+        <!-- 1. The Problem Statement -->
+        <section class="case-section-box reveal">
+          <h3>1. Problem Statement</h3>
+          <p>
+            Municipal administration officers and urban field personnel face severe friction when trying to make sense
+            of fragmented city telemetry. Infrastructure records, citizen reports, and zone health indicators are typically trapped
+            in incompatible legacy databases, preventing proactive maintenance and real-time civic resource dispatch.
+          </p>
+        </section>
+
+        <!-- 2. The Solution -->
+        <section class="case-section-box reveal">
+          <h3>2. Proposed Solution &bull; Interactive Civic Explorer</h3>
+          <p>
+            <strong>Springfield</strong> introduces a unified web-based explorer designed specifically for municipal analysts.
+            Through an intuitive geographic interface, users can toggle district heatmaps, inspect infrastructure asset health,
+            filter by anomaly severity, and drill down into localized neighborhood clusters.
+          </p>
+          <p>
+            The explorer was structured to operate smoothly in desktop browser environments, giving municipal departments
+            an accessible tool for daily monitoring and review.
+          </p>
+        </section>
+
+        <!-- 3. Key System Features -->
+        <section class="case-section-box reveal">
+          <h3>3. Key System Features</h3>
+          <ul style="list-style: none; padding-left: 0; display: flex; flex-direction: column; gap: 10px; font-size: 0.92rem; color: var(--charcoal);">
+            <li>✦ <strong>Geospatial Map Explorer:</strong> Interactive navigation with responsive panning, zooming, and layer toggles.</li>
+            <li>✦ <strong>District Health Clustering:</strong> Visual clustering of infrastructure alerts across municipal wards.</li>
+            <li>✦ <strong>Dynamic Anomaly Filters:</strong> Fast multi-criteria filtering by asset type, status, and urgency.</li>
+            <li>✦ <strong>Civic Metric Visualizations:</strong> Graphical summaries of maintenance turnaround and open issues.</li>
+          </ul>
+        </section>
+
+      </div>
+
+      <!-- Right Column: Tech Stack, Contribution & Relationship -->
+      <div class="col col-right">
+
+        <!-- 4. Technology Stack -->
+        <section class="case-section-box reveal">
+          <h3>4. Technology Stack</h3>
+          <div class="tech-tag-row">
+            <span class="tech-tag-pill">Next.js / React</span>
+            <span class="tech-tag-pill">Tailwind CSS</span>
+            <span class="tech-tag-pill">Geospatial Visualizations</span>
+            <span class="tech-tag-pill">Mapbox / Leaflet GL</span>
+            <span class="tech-tag-pill">Vercel Deployment</span>
+          </div>
+        </section>
+
+        <!-- 5. My Individual Contribution -->
+        <section class="panel panel-rose reveal">
+          <div class="panel-head">
+            <h2 class="panel-title">5. My Contribution</h2>
+            <span class="panel-label">Verified Hackathon Role</span>
+          </div>
+
+          <div class="project-contribution-callout" style="border-left:none; padding:0; background:none;">
+            <p>
+              As a first-year student participant in the Smart India Hackathon:
+            </p>
+            <ul style="list-style: none; padding-left: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.9rem; margin-top: 8px;">
+              <li>✦ <strong>UI/UX Journey Mapping:</strong> Designed user navigation flows for the explorer map to ensure non-technical municipal workers could filter data without confusion.</li>
+              <li>✦ <strong>Interface Layout Testing:</strong> Tested responsive layout behaviors across varied monitor resolutions and aspect ratios.</li>
+              <li>✦ <strong>Presentation Documentation:</strong> Assisted in synthesizing project problem-solution documentation and visual slide decks for evaluation.</li>
+            </ul>
+            <p style="font-size: 0.8rem; color: var(--dusty-rose); margin-top: 10px;">
+              <em>Note: Springfield is a dedicated, separate Smart India Hackathon initiative distinct from UrbanPulse AI.</em>
+            </p>
+          </div>
+        </section>
+
+        <!-- 6. Project Navigation Footer -->
+        <div class="project-nav-footer">
+          <a href="project-urbanpulse.html" class="project-nav-btn">&larr; Previous: UrbanPulse AI</a>
+          <a href="project-pathfinder.html" class="project-nav-btn">Next: PathFinder &rarr;</a>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Carte Postale Footer -->
+    <footer id="contact" class="postcard-footer reveal">
+      <div class="postcard-layout">
+        <div class="postcard-left">
+          <h2>Smart India Hackathon Initiative</h2>
+          <p class="postcard-lead">
+            Springfield was created during the Smart India Hackathon (SIH) competition journey.
+          </p>
+          <p class="postcard-meta-note">
+            Newton School of Technology &bull; Sara Kottawar &bull; kottawarsara@gmail.com
+          </p>
+        </div>
+
+        <div class="postcard-right">
+          <div class="postcard-actions">
+            <a href="mailto:kottawarsara@gmail.com" class="postcard-email-link">kottawarsara@gmail.com</a>
+            <button class="copy-email-nav" data-copy="kottawarsara@gmail.com">Copy Email Address</button>
+          </div>
+          <div class="postcard-socials">
+            <a href="https://github.com/pagoll-glitch" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/sara-kottawar-a11650429/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a href="contact.html">Say Bonjour ↗</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Portfolio Core Engine -->
+  <script src="main.js"></script>
+</body>
+
+</html>

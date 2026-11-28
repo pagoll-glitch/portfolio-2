@@ -4036,3 +4036,552 @@ button {
   color: var(--champagne-gold) !important;
 }
 
+
+/* ==========================================================================
+   S&AI ASSESSMENT UPGRADES: SKILLS, S&AI CONTRIBUTIONS & 5-PROJECT EXPANSION
+   ========================================================================== */
+
+/* Skills Matrix */
+.skills-category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 1rem;
+}
+
+.skills-category-card {
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(201, 172, 123, 0.4);
+  border-radius: 8px;
+  padding: 18px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.skills-category-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--champagne-gold);
+}
+
+[data-theme="dark"] .skills-category-card {
+  background: #231b2e;
+  border-color: rgba(201, 172, 123, 0.3);
+}
+
+.skills-category-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed rgba(201, 172, 123, 0.4);
+}
+
+.skills-category-icon {
+  font-size: 1.4rem;
+}
+
+.skills-category-title {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--midnight-plum);
+  margin: 0;
+}
+
+[data-theme="dark"] .skills-category-title {
+  color: #fbf7ee;
+}
+
+.skills-item-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.skill-row-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.88rem;
+  color: var(--charcoal);
+}
+
+[data-theme="dark"] .skill-row-item {
+  color: #e5dde9;
+}
+
+.skill-name-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.skill-name-wrap::before {
+  content: "✦";
+  color: var(--champagne-gold);
+  font-size: 0.75rem;
+}
+
+.skill-context-link {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--dusty-rose);
+  text-decoration: none;
+  border: 1px solid rgba(217, 168, 176, 0.5);
+  background: rgba(217, 168, 176, 0.12);
+  padding: 2px 8px;
+  border-radius: 99px;
+  transition: all 0.2s ease;
+}
+
+.skill-context-link:hover {
+  background: var(--midnight-plum);
+  color: #fff;
+  border-color: var(--midnight-plum);
+}
+
+[data-theme="dark"] .skill-context-link {
+  color: var(--champagne-gold);
+  border-color: rgba(201, 172, 123, 0.4);
+  background: rgba(201, 172, 123, 0.12);
+}
+
+[data-theme="dark"] .skill-context-link:hover {
+  background: var(--champagne-gold);
+  color: #171120;
+}
+
+/* 5 Projects Hub Grid */
+.projects-showcase-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+  margin-top: 1.2rem;
+}
+
+.project-card-full {
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(201, 172, 123, 0.45);
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card-full:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--champagne-gold);
+}
+
+[data-theme="dark"] .project-card-full {
+  background: #231b2e;
+  border-color: rgba(201, 172, 123, 0.35);
+}
+
+.project-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
+  border-bottom: 1px dashed rgba(201, 172, 123, 0.4);
+  padding-bottom: 12px;
+}
+
+.project-badge-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 99px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(201, 172, 123, 0.18);
+  border: 1px solid var(--champagne-gold);
+  color: var(--midnight-plum);
+}
+
+[data-theme="dark"] .project-badge-tag {
+  color: var(--champagne-gold);
+  background: rgba(201, 172, 123, 0.15);
+}
+
+.project-card-title-group h3 {
+  font-family: var(--font-serif);
+  font-size: 1.7rem;
+  color: var(--midnight-plum);
+  margin: 4px 0 2px;
+}
+
+[data-theme="dark"] .project-card-title-group h3 {
+  color: #fbf7ee;
+}
+
+.project-card-event {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--dusty-rose);
+}
+
+.project-problem-box {
+  background: rgba(248, 243, 236, 0.65);
+  border-left: 3px solid var(--dusty-rose);
+  padding: 10px 14px;
+  border-radius: 0 6px 6px 0;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--charcoal);
+}
+
+[data-theme="dark"] .project-problem-box {
+  background: #1c1525;
+  color: #ded7e8;
+  border-left-color: var(--champagne-gold);
+}
+
+.project-problem-box b {
+  color: var(--midnight-plum);
+  display: block;
+  margin-bottom: 2px;
+}
+
+[data-theme="dark"] .project-problem-box b {
+  color: #fcf8f0;
+}
+
+.project-contribution-callout {
+  background: rgba(201, 172, 123, 0.12);
+  border-left: 3px solid var(--champagne-gold);
+  padding: 10px 14px;
+  border-radius: 0 6px 6px 0;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--charcoal);
+}
+
+[data-theme="dark"] .project-contribution-callout {
+  background: rgba(201, 172, 123, 0.08);
+  color: #ded7e8;
+}
+
+.project-contribution-callout b {
+  color: var(--midnight-plum);
+  display: block;
+  margin-bottom: 2px;
+}
+
+[data-theme="dark"] .project-contribution-callout b {
+  color: var(--champagne-gold);
+}
+
+.project-links-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+/* S&AI Contributions Section (3 Marks) */
+.sai-section-wrapper {
+  margin-top: 1.5rem;
+}
+
+.sai-rubric-notice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px 18px;
+  background: linear-gradient(135deg, rgba(48, 40, 58, 0.95), rgba(70, 55, 78, 0.95));
+  color: var(--ivory);
+  border-radius: 8px;
+  border: 1px solid var(--champagne-gold);
+  margin-bottom: 1.2rem;
+}
+
+.sai-rubric-notice b {
+  color: var(--champagne-gold);
+  font-size: 0.92rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.sai-rubric-notice span {
+  font-size: 0.8rem;
+  color: #e5dde9;
+}
+
+.sai-card-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sai-pr-card {
+  background: #ffffff;
+  border: 1.5px solid rgba(201, 172, 123, 0.45);
+  border-radius: 10px;
+  padding: 22px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  position: relative;
+  transition: all 0.25s ease;
+}
+
+.sai-pr-card:hover {
+  border-color: var(--champagne-gold);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+[data-theme="dark"] .sai-pr-card {
+  background: #221a2d;
+  border-color: rgba(201, 172, 123, 0.35);
+}
+
+.sai-pr-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 10px;
+  border-bottom: 1px dashed rgba(201, 172, 123, 0.4);
+  padding-bottom: 12px;
+}
+
+.sai-task-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 4px;
+  background: var(--midnight-plum);
+  color: var(--champagne-gold);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+[data-theme="dark"] .sai-task-badge {
+  background: #171120;
+  border: 1px solid var(--champagne-gold);
+}
+
+.sai-status-badge {
+  padding: 3px 10px;
+  border-radius: 99px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.sai-status-merged {
+  background: rgba(39, 201, 63, 0.15);
+  color: #1e7e34;
+  border: 1px solid rgba(39, 201, 63, 0.4);
+}
+
+[data-theme="dark"] .sai-status-merged {
+  background: rgba(39, 201, 63, 0.2);
+  color: #5ce077;
+}
+
+.sai-status-submitted {
+  background: rgba(201, 172, 123, 0.2);
+  color: #8c6a2d;
+  border: 1px solid var(--champagne-gold);
+}
+
+[data-theme="dark"] .sai-status-submitted {
+  background: rgba(201, 172, 123, 0.15);
+  color: var(--champagne-gold);
+}
+
+.sai-pr-title {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  color: var(--midnight-plum);
+  margin: 4px 0;
+}
+
+[data-theme="dark"] .sai-pr-title {
+  color: #fbf7ee;
+}
+
+.sai-fields-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  background: rgba(248, 243, 236, 0.5);
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(201, 172, 123, 0.25);
+}
+
+[data-theme="dark"] .sai-fields-grid {
+  background: #1a1324;
+  border-color: rgba(201, 172, 123, 0.2);
+}
+
+.sai-field-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sai-field-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--dusty-rose);
+}
+
+[data-theme="dark"] .sai-field-label {
+  color: var(--champagne-gold);
+}
+
+.sai-field-value {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--charcoal);
+  word-break: break-word;
+}
+
+[data-theme="dark"] .sai-field-value {
+  color: #ded7e8;
+}
+
+.sai-breakdown-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--charcoal);
+}
+
+[data-theme="dark"] .sai-breakdown-box {
+  color: #d8cfe2;
+}
+
+.sai-breakdown-box b {
+  color: var(--midnight-plum);
+}
+
+[data-theme="dark"] .sai-breakdown-box b {
+  color: #fdfaf5;
+}
+
+.achievements-timeline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 1rem;
+}
+
+.achievement-card-row {
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(201, 172, 123, 0.35);
+  border-radius: 8px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  transition: all 0.2s ease;
+}
+
+.achievement-card-row:hover {
+  transform: translateX(4px);
+  border-color: var(--champagne-gold);
+  background: #ffffff;
+}
+
+[data-theme="dark"] .achievement-card-row {
+  background: #241c30;
+  border-color: rgba(201, 172, 123, 0.25);
+}
+
+[data-theme="dark"] .achievement-card-row:hover {
+  background: #2b2138;
+}
+
+.achievement-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.achievement-icon {
+  font-size: 1.5rem;
+}
+
+.achievement-info h4 {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  color: var(--midnight-plum);
+  margin: 0;
+}
+
+[data-theme="dark"] .achievement-info h4 {
+  color: #fbf7ee;
+}
+
+.achievement-info span {
+  font-size: 0.8rem;
+  color: var(--dusty-rose);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+[data-theme="dark"] .achievement-info span {
+  color: var(--champagne-gold);
+}
+
+.achievement-tag-pill {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 99px;
+  background: rgba(201, 172, 123, 0.15);
+  border: 1px solid rgba(201, 172, 123, 0.35);
+  color: var(--midnight-plum);
+}
+
+[data-theme="dark"] .achievement-tag-pill {
+  color: #ded7e8;
+  border-color: rgba(201, 172, 123, 0.3);
+}
+

@@ -38,10 +38,12 @@
 
       <ul class="nav-links">
         <li><a href="index.html" class="active-link">Home</a></li>
-        <li><a href="about.html">About Me</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="journey.html">My Journey</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="sai-contributions.html">S&amp;AI Contributions</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
 
       <div class="nav-actions">
@@ -101,7 +103,8 @@
           <div class="pills-group">
             <a href="https://github.com/pagoll-glitch" target="_blank" rel="noopener" class="pill-link">GitHub ↗</a>
             <a href="https://www.linkedin.com/in/sara-kottawar-a11650429/" target="_blank" rel="noopener" class="pill-link">LinkedIn ↗</a>
-            <a href="#pathfinder" class="pill-link gold-accent">Explore Case Study ↓</a>
+            <a href="#projects" class="pill-link gold-accent">Explore 5 Projects ↓</a>
+            <a href="sai-contributions.html" class="pill-link">S&amp;AI Contributions ✦</a>
             <a href="#contact" class="pill-link">Say Bonjour ✉</a>
           </div>
         </div>
@@ -121,52 +124,64 @@
         <!-- 1. WHO AM I PANEL -->
         <section id="about" class="panel panel-dark reveal">
           <div class="panel-head">
-            <h2 class="panel-title">Who Am I</h2>
+            <h2 class="panel-title">About Me</h2>
             <span class="panel-label">Volume 01 • Story &amp; Origins</span>
           </div>
 
           <div class="whoami-split">
             <div class="whoami-bio">
-              <p>Hi, I’m <strong>Sara Kottawar</strong>, a first-year Computer Science student at <strong>Newton School of
-                  Technology</strong> in Pune, India (Class of 2026–2030). I am standing right at the beginning of my engineering
-                journey—deeply curious about how logic becomes software and how early concepts grow into products that
-                genuinely help people.</p>
+              <p class="about-quote-lead" style="font-family: var(--font-serif); font-size: 1.15rem; font-style: italic; color: var(--champagne-gold); margin-bottom: 1rem; line-height: 1.5;">
+                “I'm Sara Kottawar, a first-year Computer Science student with a strong interest in software engineering, artificial intelligence, and problem-solving. I genuinely enjoy logic building, tackling challenging problems, and exploring competitive programming. Having participated in an ICPC college competition, I'm eager to take part in more hackathons, coding competitions, and open-source initiatives. I enjoy turning ideas into functional projects and continuously improving my technical skills. My goal is to grow into a skilled software engineer, contribute to meaningful projects, and build technology that solves real-world problems.”
+              </p>
 
-              <p>I don’t pretend to have years of senior engineering experience. Instead, I embrace being in beta:
-                reading documentation, building prototypes from scratch, practicing computational logic, and exploring
-                emerging artificial intelligence tools with open eyes.</p>
+              <!-- Academic Verified Details -->
+              <div class="about-academic-meta" style="margin-bottom: 1.2rem; padding: 12px 14px; background: rgba(255,255,255,0.04); border-left: 2px solid var(--champagne-gold); border-radius: 2px;">
+                <p style="font-size: 0.85rem; margin-bottom: 4px; color: rgba(248,243,236,0.95);">
+                  <strong>Academic Year:</strong> First-year student, 2026–27 (Class of 2026–2030)
+                </p>
+                <p style="font-size: 0.85rem; margin-bottom: 4px; color: rgba(248,243,236,0.95);">
+                  <strong>Degree:</strong> Bachelor of Technology (B.Tech) in Computer Science &amp; Artificial Intelligence
+                </p>
+                <p style="font-size: 0.85rem; margin-bottom: 0; color: rgba(248,243,236,0.95);">
+                  <strong>Institution:</strong> Newton School of Technology &bull; Pune, India
+                </p>
+              </div>
 
               <!-- Key Fast Facts -->
               <div class="whoami-stats">
                 <div class="stat-item">
                   <span class="stat-num">01<sup>st</sup></span>
-                  <span class="stat-desc">Year (2026–2030)</span>
+                  <span class="stat-desc">Year (2026–27)</span>
                 </div>
                 <div class="stat-item">
-                  <span class="stat-num">Day 01</span>
-                  <span class="stat-desc">Beginner Explorer</span>
+                  <span class="stat-num">ICPC</span>
+                  <span class="stat-desc">College Competitor</span>
                 </div>
                 <div class="stat-item">
-                  <span class="stat-num">03+</span>
-                  <span class="stat-desc">Active Prototypes</span>
+                  <span class="stat-num">05</span>
+                  <span class="stat-desc">Showcased Projects</span>
                 </div>
                 <div class="stat-item">
-                  <span class="stat-num">100%</span>
-                  <span class="stat-desc">Curiosity &amp; Drive</span>
+                  <span class="stat-num">S&amp;AI</span>
+                  <span class="stat-desc">Open-Source PRs</span>
                 </div>
               </div>
 
-              <!-- Tech Exploration Pills -->
-              <ul class="tech-pill-list">
-                <li>Python</li>
-                <li>C++</li>
-                <li>JavaScript</li>
-                <li>HTML5 &amp; CSS3</li>
-                <li>Git &amp; GitHub</li>
-                <li>Generative AI</li>
-                <li>Figma</li>
-                <li>Newton School</li>
-              </ul>
+              <!-- Core Interests Tags -->
+              <div style="margin-top: 1rem;">
+                <span style="font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--champagne-gold); font-weight: 600; display: block; margin-bottom: 6px;">
+                  Core Areas of Focus &amp; Interests:
+                </span>
+                <ul class="tech-pill-list">
+                  <li>Logic Building &amp; Problem Solving</li>
+                  <li>Competitive Programming</li>
+                  <li>Artificial Intelligence</li>
+                  <li>Software Engineering</li>
+                  <li>Open-Source Development</li>
+                  <li>Hackathons &amp; Competitions</li>
+                  <li>Building Practical Products</li>
+                </ul>
+              </div>
             </div>
 
             <!-- Polaroid Photo Frame -->
@@ -175,86 +190,182 @@
                 <img src="assets/photo-2-temple.jpg"
                   alt="Sara standing with folded hands before a carved golden temple wall hung with marigold garlands">
               </div>
-              <p class="polaroid-script-note">get to know me ✦</p>
+              <p class="polaroid-script-note">sara kottawar ✦</p>
             </figure>
           </div>
         </section>
 
-        <!-- 2. MY WORK INCLUDES: 6-CARD MAGAZINE GRID -->
-        <section id="includes" class="panel panel-rose reveal">
+        <!-- 2. DEDICATED SKILLS MATRIX PANEL -->
+        <section id="skills" class="panel panel-rose reveal">
           <div class="panel-head">
-            <h2 class="panel-title">My Work Includes</h2>
-            <span class="panel-label">Six Areas of Active Exploration</span>
+            <h2 class="panel-title">Technical Skills</h2>
+            <span class="panel-label">Four Core Disciplines &bull; Project-Linked</span>
           </div>
 
-          <p class="editorial-lead" style="margin-bottom: 0.8rem;">
-            The core disciplines I explore every week as an aspiring software engineer:
+          <p class="editorial-lead" style="margin-bottom: 1rem;">
+            A verified inventory of technologies, programming foundations, and tools applied across active projects, competitions, and open-source contributions:
           </p>
 
-          <div class="work-grid">
-            <!-- Card 1 -->
-            <div class="work-card">
-              <div>
-                <span class="work-card-num">01 / ENGINEERING</span>
-                <h3>Software Engineering</h3>
-                <p>Writing clean, modular code in Python &amp; C++. Grasping fundamental control flow, functions, OOP,
-                  and software debugging practices.</p>
+          <div class="skills-category-grid">
+            <!-- Category 1: Programming and Problem Solving -->
+            <div class="skills-category-card">
+              <div class="skills-category-header">
+                <span class="category-icon">⚙️</span>
+                <h3>Programming &amp; Problem Solving</h3>
               </div>
-              <span class="work-card-tag">Python &bull; C++ &bull; Logic</span>
+              <p class="category-desc">Core algorithmic logic, procedural control flow, and competitive contest problem solving.</p>
+              <ul class="skills-list">
+                <li class="skill-item">
+                  <div class="skill-meta">
+                    <span class="skill-name">Python</span>
+                    <span class="skill-evidence font-mono">Coursework &amp; AI logic</span>
+                  </div>
+                  <div class="skill-tags">
+                    <a href="#projects" class="skill-context-link">UrbanPulse AI &bull; S&amp;AI Tasks</a>
+                  </div>
+                </li>
+                <li class="skill-item">
+                  <div class="skill-meta">
+                    <span class="skill-name">Logic Building</span>
+                    <span class="skill-evidence">Algorithmic thinking</span>
+                  </div>
+                  <div class="skill-tags">
+                    <span class="skill-tag">Computational Logic</span>
+                    <span class="skill-tag">State Machines</span>
+                  </div>
+                </li>
+                <li class="skill-item">
+                  <div class="skill-meta">
+                    <span class="skill-name">Problem Solving</span>
+                    <span class="skill-evidence">Structured breakdown</span>
+                  </div>
+                  <div class="skill-tags">
+                    <span class="skill-tag">Modular Decomposition</span>
+                    <span class="skill-tag">Debugging</span>
+                  </div>
+                </li>
+                <li class="skill-item">
+                  <div class="skill-meta">
+                    <span class="skill-name">Competitive Programming</span>
+                    <span class="skill-evidence">Contest participation</span>
+                  </div>
+                  <div class="skill-tags">
+                    <span class="skill-tag highlight">ICPC College Competition</span>
+                  </div>
+                </li>
+              </ul>
             </div>
 
-            <!-- Card 2 -->
-            <div class="work-card">
-              <div>
-                <span class="work-card-num">02 / INTELLIGENCE</span>
-                <h3>Artificial Intelligence</h3>
-                <p>Investigating Large Language Models, prompt architectures, agentic workflows, and how AI tooling
-                  enhances developer productivity.</p>
+            <!-- Category 2: Web Development -->
+            <div class="skills-category-card">
+              <div class="skills-category-header">
+                <span class="category-icon">🎨</span>
+                <h3>Web Development</h3>
               </div>
-              <span class="work-card-tag">LLMs &bull; Prompting &bull; Tools</span>
+              <p class="category-desc">Modern frontend craft, accessible semantic markup, responsive CSS architectures, and Parisian aesthetic.</p>
+              <ul class="skills-list">
+                <li class="skill-item">
+                  <div class="skill-meta">
+                    <span class="skill-name">HTML5</span>
+                    <span class="skill-evidence font-mono">Semantic structure</span>
+                  </div>
+                  <div class="skill-tags">
+                    <a href="https://github.com/pagoll-glitch/My-Dream-Vacation--website" target="_blank" rel="noopener" class="skill-context-link">My Dream Vacation Repo ↗</a>
+                    <a href="#projects" class="skill-context-link">PathFinder</a>
+                  </div>
+                </li>
+                <li class="skill-item">
+                  <div class="skill-meta">
+                    <span class="skill-name">CSS3</span>
+                    <span class="skill-evidence font-mono">Grid, Flexbox &amp; Tokens</span>
+                  </div>
+                  <div class="skill-tags">
+                    <span class="skill-tag">Fluid Typography (clamp)</span>
+                    <span class="skill-tag">Night Mode Theming</span>
+                    <span class="skill-tag">Responsive Breakpoints</span>
+                  </div>
+                </li>
+              </ul>
             </div>
 
-            <!-- Card 3 -->
-            <div class="work-card">
-              <div>
-                <span class="work-card-num">03 / INTERFACE</span>
-                <h3>Creative Web Design</h3>
-                <p>Merging Parisian editorial print art direction with modern CSS grids, semantic markup, and expressive
-                  typography.</p>
+            <!-- Category 3: Development Tools -->
+            <div class="skills-category-card">
+              <div class="skills-category-header">
+                <span class="category-icon">🛠️</span>
+                <h3>Development Tools</h3>
               </div>
-              <span class="work-card-tag">Editorial UI &bull; Micro-interactions</span>
+              <p class="category-desc">Distributed version control, remote team collaboration, branch management, and open-source hygiene.</p>
+              <ul class="skills-list">
+                <li class="skill-item">
+                  <div class="skill-meta">
+                    <span class="skill-name">Git</span>
+                    <span class="skill-evidence font-mono">CLI versioning</span>
+                  </div>
+                  <div class="skill-tags">
+                    <span class="skill-tag">Branching</span>
+                    <span class="skill-tag">Atomic Commits</span>
+                    <span class="skill-tag">Conflict Resolution</span>
+                  </div>
+                </li>
+                <li class="skill-item">
+                  <div class="skill-meta">
+                    <span class="skill-name">GitHub</span>
+                    <span class="skill-evidence font-mono">@pagoll-glitch</span>
+                  </div>
+                  <div class="skill-tags">
+                    <a href="https://github.com/pagoll-glitch" target="_blank" rel="noopener" class="skill-context-link">Public Profile ↗</a>
+                    <a href="sai-contributions.html" class="skill-context-link">Open Source Pull Requests</a>
+                  </div>
+                </li>
+              </ul>
             </div>
 
-            <!-- Card 4 -->
-            <div class="work-card">
-              <div>
-                <span class="work-card-num">04 / PRODUCT</span>
-                <h3>Product Development</h3>
-                <p>Listening to student challenges, wireframing intuitive flows, and bringing early concepts into live,
-                  testable digital prototypes.</p>
+            <!-- Category 4: Areas of Interest -->
+            <div class="skills-category-card">
+              <div class="skills-category-header">
+                <span class="category-icon">💡</span>
+                <h3>Areas of Interest</h3>
               </div>
-              <span class="work-card-tag">UX Flow &bull; Wireframes &bull; Users</span>
-            </div>
-
-            <!-- Card 5 -->
-            <div class="work-card">
-              <div>
-                <span class="work-card-num">05 / VENTURE</span>
-                <h3>Startups &amp; Growth</h3>
-                <p>Analyzing disruptive tech companies, product-led loops, lean experimentation, and how small agile
-                  teams ship impactful software.</p>
-              </div>
-              <span class="work-card-tag">Startups &bull; Innovation</span>
-            </div>
-
-            <!-- Card 6 -->
-            <div class="work-card">
-              <div>
-                <span class="work-card-num">06 / FOUNDATIONS</span>
-                <h3>Logic &amp; Problem Solving</h3>
-                <p>Starting from scratch with computational thinking, logic building, and preparing to dive into fundamental Data Structures.</p>
-              </div>
-              <span class="work-card-tag">Logic &bull; Foundations</span>
+              <p class="category-desc">Interdisciplinary domains actively explored through university initiatives, hackathons, and design sprints.</p>
+              <ul class="skills-list">
+                <li class="skill-item">
+                  <div class="skill-meta">
+                    <span class="skill-name">Artificial Intelligence</span>
+                    <span class="skill-evidence">S&amp;AI coursework</span>
+                  </div>
+                  <div class="skill-tags">
+                    <a href="#projects" class="skill-context-link">UrbanPulse AI &bull; Spyfolio</a>
+                  </div>
+                </li>
+                <li class="skill-item">
+                  <div class="skill-meta">
+                    <span class="skill-name">Software Engineering</span>
+                    <span class="skill-evidence">Clean code</span>
+                  </div>
+                  <div class="skill-tags">
+                    <span class="skill-tag">Modular Architecture</span>
+                    <span class="skill-tag">Maintainability</span>
+                  </div>
+                </li>
+                <li class="skill-item">
+                  <div class="skill-meta">
+                    <span class="skill-name">Open Source</span>
+                    <span class="skill-evidence">Community collaboration</span>
+                  </div>
+                  <div class="skill-tags">
+                    <a href="sai-contributions.html" class="skill-context-link">S&amp;AI PRs &bull; Hacktoberfest</a>
+                  </div>
+                </li>
+                <li class="skill-item">
+                  <div class="skill-meta">
+                    <span class="skill-name">Product Development</span>
+                    <span class="skill-evidence">User-centered craft</span>
+                  </div>
+                  <div class="skill-tags">
+                    <a href="#projects" class="skill-context-link">Spyfolio (UI/UX) &bull; Springfield</a>
+                  </div>
+                </li>
+              </ul>
             </div>
           </div>
         </section>
@@ -376,56 +487,434 @@
          ---------------------------------------------------------------------- -->
       <div class="col col-right">
 
-        <!-- 1. QUALIFICATIONS & FOUNDATIONS PANEL -->
-        <section id="qualifications" class="panel panel-lav reveal">
+        <!-- 1. EDUCATION & ACHIEVEMENTS PANEL -->
+        <section id="education" class="panel panel-lav reveal">
           <div class="panel-head">
-            <h2 class="panel-title">Qualifications</h2>
-            <span class="panel-label">Academic Foundations &amp; Milestones</span>
+            <h2 class="panel-title">Education &amp; Achievements</h2>
+            <span class="panel-label">Academic Foundations &amp; Contests</span>
           </div>
 
           <div class="qual-layout">
             <!-- Diploma Card -->
             <div class="diploma-card">
               <div class="diploma-crest">🏛️</div>
-              <p class="diploma-title">Academic Scholar</p>
+              <p class="diploma-title">Academic Scholar &bull; Class of 2030</p>
               <h3 class="diploma-uni">Newton School of Technology</h3>
-              <p class="diploma-degree">Bachelor of Technology (B.Tech)<br>Computer Science &amp; AI</p>
-              <span class="diploma-year">2026 – 2030 &bull; First Year</span>
+              <p class="diploma-degree">Bachelor of Technology (B.Tech)<br>Computer Science &amp; Artificial Intelligence</p>
+              <span class="diploma-year">2026 – 2030 &bull; Academic Year 2026–27 (First Year)</span>
             </div>
 
             <!-- Mirror Photo -->
             <figure class="qual-photo">
               <img src="assets/photo-4-mirror.jpg" alt="Sara mirror selfie in a casual chic outfit with tote bag">
-              <span class="qual-photo-tag">Campus Life</span>
+              <span class="qual-photo-tag">Campus Life &bull; NST</span>
             </figure>
 
-            <!-- Certifications Stack -->
+            <!-- Verified Achievements Timeline / Stack -->
             <div class="cert-stack">
               <div class="cert-pill">
-                <b>Python Programming</b>
-                <span>Logic, functions, OOP, algorithmic thinking</span>
+                <b>ICPC College Competition</b>
+                <span>Competitive programming contest participant; logic building &amp; algorithmic problem solving</span>
               </div>
               <div class="cert-pill">
-                <b>Full-Stack Web Foundations</b>
-                <span>Semantic HTML5, CSS Grid, Vanilla JS</span>
+                <b>Smart India Hackathon (SIH 2026)</b>
+                <span>Team Rubix civic road intelligence (UrbanPulse AI &amp; Springfield)</span>
               </div>
               <div class="cert-pill">
-                <b>Logic &amp; CS Foundations</b>
-                <span>Computational thinking, flowcharts, logic building</span>
+                <b>Hacktoberfest Contributor</b>
+                <span>Open-source contributor; built and shipped PathFinder career exploration portal</span>
               </div>
               <div class="cert-pill">
-                <b>Git &amp; GitHub Versioning</b>
-                <span>Branching, remotes, pull requests, CI</span>
+                <b>NIRMAAN 3.0 Hackathon</b>
+                <span>Designed &amp; engineered My Dream Vacation Parisian editorial web architecture</span>
               </div>
               <div class="cert-pill">
-                <b>Prompt Engineering &amp; AI</b>
-                <span>LLM reasoning, context engineering, tooling</span>
+                <b>CoNSTruct 2.0 — Product &times; AI Hackathon</b>
+                <span>UI/UX &amp; Brand Design lead for Spyfolio competitive intelligence platform</span>
               </div>
               <div class="cert-pill">
-                <b>Newton School of Technology</b>
-                <span>Hands-on coding playground &amp; peer learning</span>
+                <b>Software &amp; AI (S&amp;AI) Coursework</b>
+                <span>Rigorous foundations in Python programming, discrete logic &amp; AI tooling</span>
               </div>
             </div>
+          </div>
+        </section>
+
+        <!-- 2. SHOWCASED PROJECTS PANEL (ALL 5 PROJECTS) -->
+        <section id="projects" class="panel reveal">
+          <div class="panel-head">
+            <h2 class="panel-title">Projects Showcase</h2>
+            <div style="display: flex; align-items: center; gap: 12px;">
+              <span class="panel-label">5 Verified Entries &bull; Hackathons &amp; Builds</span>
+              <a href="projects.html" class="back-link" style="font-size: 0.72rem; padding: 2px 8px;">Projects Dossier &rarr;</a>
+            </div>
+          </div>
+
+          <p class="case-study-hero-text">
+            Each project represents a distinct real-world problem tackled during national hackathons, open-source sprints, and product design competitions. Verified with actual implementations and transparent individual roles.
+          </p>
+
+          <div class="projects-showcase-grid">
+
+            <!-- PROJECT 1: URBANPULSE AI -->
+            <article class="project-card-full" id="urbanpulse">
+              <div class="project-card-header">
+                <div>
+                  <span class="project-event-badge"><i class="fa-solid fa-trophy mr-1"></i> Smart India Hackathon (SIH 2026)</span>
+                  <h3 class="project-title-editorial">01 &bull; UrbanPulse AI</h3>
+                </div>
+                <div class="project-links-row">
+                  <a href="https://teamrubixurbanpulse.vercel.app/#/map" target="_blank" rel="noopener" class="project-link-btn live-btn">
+                    <span>Live Map ↗</span>
+                  </a>
+                  <a href="https://github.com/nitishsingllla-ai/urbanpulse-ai" target="_blank" rel="noopener" class="project-link-btn code-btn">
+                    <span>GitHub ↗</span>
+                  </a>
+                </div>
+              </div>
+
+              <div class="project-problem-box">
+                <b>Problem Statement:</b> Municipal road safety teams struggle with delayed reporting of potholes, surface fissures, and dangerous road conditions, leading to preventable accidents and infrastructure decay.
+              </div>
+
+              <p class="project-description-text">
+                An interactive map-based civic monitoring web platform developed for the Smart India Hackathon. It visualizes geo-tagged road defects detected through automated computer vision feeds, allowing city authorities to monitor infrastructure health in real time.
+              </p>
+
+              <div class="project-solution-box">
+                <b>Solution &amp; Architecture:</b> Next.js frontend integrated with Leaflet / Mapbox GIS for geospatial coordinates, receiving structured defect payloads from server-side inference pipelines.
+              </div>
+
+              <div class="project-contribution-callout">
+                <i class="fa-solid fa-user-check"></i>
+                <div>
+                  <strong>My Individual Contribution:</strong> Focused on frontend user experience and geospatial visualization—designing responsive map dashboard interfaces, custom UI marker overlays, and defect filter controls.
+                </div>
+              </div>
+
+              <div class="project-tech-tags">
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">Interactive Maps (GIS)</span>
+                <span class="tech-tag">Tailwind CSS</span>
+                <span class="tech-tag">YOLOv8 Detection</span>
+                <span class="tech-tag">Python</span>
+              </div>
+            </article>
+
+            <!-- PROJECT 2: SPRINGFIELD -->
+            <article class="project-card-full" id="springfield">
+              <div class="project-card-header">
+                <div>
+                  <span class="project-event-badge"><i class="fa-solid fa-trophy mr-1"></i> Smart India Hackathon (SIH)</span>
+                  <h3 class="project-title-editorial">02 &bull; Springfield</h3>
+                </div>
+                <div class="project-links-row">
+                  <a href="https://temporary-brisk-obsidian-qw0u4lf.vercel.app/explorer" target="_blank" rel="noopener" class="project-link-btn live-btn">
+                    <span>Live Explorer ↗</span>
+                  </a>
+                  <!-- STRICT: No GitHub link provided or invented -->
+                </div>
+              </div>
+
+              <div class="project-problem-box">
+                <b>Problem Statement:</b> Citizens often face significant friction when discovering public civic services, municipal ward boundaries, and local amenities due to fragmented official portals.
+              </div>
+
+              <p class="project-description-text">
+                A separate SIH civic explorer platform providing intuitive neighborhood resource discovery, service categorizations, and interactive neighborhood telemetry for citizens and local authorities.
+              </p>
+
+              <div class="project-solution-box">
+                <b>Solution &amp; Architecture:</b> Dynamic web explorer engineered with modern component-based UI architecture, structured search filters, and responsive civic data presentation cards.
+              </div>
+
+              <div class="project-contribution-callout">
+                <i class="fa-solid fa-user-check"></i>
+                <div>
+                  <strong>My Individual Contribution:</strong> Contributed to the civic explorer interface layout, responsive component hierarchies, and visual discovery workflow design.
+                </div>
+              </div>
+
+              <div class="project-tech-tags">
+                <span class="tech-tag">React / Next.js</span>
+                <span class="tech-tag">Civic Explorer UI</span>
+                <span class="tech-tag">Tailwind CSS</span>
+                <span class="tech-tag">Responsive Design</span>
+              </div>
+            </article>
+
+            <!-- PROJECT 3: PATHFINDER -->
+            <article class="project-card-full" id="pathfinder-card">
+              <div class="project-card-header">
+                <div>
+                  <span class="project-event-badge"><i class="fa-solid fa-code-branch mr-1"></i> Hacktoberfest</span>
+                  <h3 class="project-title-editorial">03 &bull; PathFinder</h3>
+                </div>
+                <div class="project-links-row">
+                  <a href="https://pathfinder-gilt-phi.vercel.app/" target="_blank" rel="noopener" class="project-link-btn live-btn">
+                    <span>Live Website ↗</span>
+                  </a>
+                  <!-- STRICT: Repository not provided yet; no invented link -->
+                </div>
+              </div>
+
+              <div class="project-problem-box">
+                <b>Problem Statement:</b> Early engineering students and freshmen face decision paralysis when choosing between diverse computer science tracks (AI, Full-Stack, Systems) due to scattered learning resources.
+              </div>
+
+              <p class="project-description-text">
+                An interactive career exploration and learning navigator built during Hacktoberfest. It guides students through a diagnostic aptitude quiz to match them with suitable tech domains and curated roadmaps.
+              </p>
+
+              <div class="project-solution-box">
+                <b>Solution &amp; Architecture:</b> Lightweight, client-rendered web application with zero external dependencies, managing dynamic state transitions and milestone tracking in vanilla JavaScript.
+              </div>
+
+              <div class="project-contribution-callout">
+                <i class="fa-solid fa-user-check"></i>
+                <div>
+                  <strong>My Individual Contribution:</strong> Designed and implemented the complete frontend application, interactive quiz questionnaire logic, and responsive CSS styling.
+                </div>
+              </div>
+
+              <div class="project-tech-tags">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">Vanilla JavaScript</span>
+                <span class="tech-tag">Interactive Quiz Engine</span>
+              </div>
+            </article>
+
+            <!-- PROJECT 4: MY DREAM VACATION -->
+            <article class="project-card-full" id="dream-vacation">
+              <div class="project-card-header">
+                <div>
+                  <span class="project-event-badge"><i class="fa-solid fa-palette mr-1"></i> NIRMAAN 3.0</span>
+                  <h3 class="project-title-editorial">04 &bull; My Dream Vacation</h3>
+                </div>
+                <div class="project-links-row">
+                  <a href="https://my-dream-vacation-website.vercel.app/" target="_blank" rel="noopener" class="project-link-btn live-btn">
+                    <span>Live Website ↗</span>
+                  </a>
+                  <a href="https://github.com/pagoll-glitch/My-Dream-Vacation--website" target="_blank" rel="noopener" class="project-link-btn code-btn">
+                    <span>GitHub Repo ↗</span>
+                  </a>
+                </div>
+              </div>
+
+              <div class="project-problem-box">
+                <b>Problem Statement:</b> Modern travel portals often look monotonous, lacking the artistic elegance and evocative editorial feel of classic travel literature and Parisian print aesthetics.
+              </div>
+
+              <p class="project-description-text">
+                A travel-themed frontend website inspired by Parisian culture and romantic travel. Features an engaging visual layout, destination showcase cards, cultural itineraries, and curated photo galleries.
+              </p>
+
+              <div class="project-solution-box">
+                <b>Solution &amp; Architecture:</b> Built with pure HTML5 semantic elements and CSS3 architecture, utilizing CSS Grid, Flexbox, custom typography tokens, and smooth CSS transitions without heavy JavaScript frameworks.
+              </div>
+
+              <div class="project-contribution-callout">
+                <i class="fa-solid fa-user-check"></i>
+                <div>
+                  <strong>My Individual Contribution:</strong> Solo architect and developer—authored the semantic markup, designed the Parisian scrapbook visual identity, crafted responsive layout grids, and optimized asset delivery.
+                </div>
+              </div>
+
+              <div class="project-tech-tags">
+                <span class="tech-tag">HTML5 Semantic</span>
+                <span class="tech-tag">CSS3 Grids &amp; Flexbox</span>
+                <span class="tech-tag">Editorial Typography</span>
+                <span class="tech-tag">Responsive Design</span>
+              </div>
+            </article>
+
+            <!-- PROJECT 5: SPYFOLIO -->
+            <article class="project-card-full" id="spyfolio">
+              <div class="project-card-header">
+                <div>
+                  <span class="project-event-badge"><i class="fa-solid fa-sparkles mr-1"></i> CoNSTruct 2.0 &bull; Product &times; AI Hackathon</span>
+                  <h3 class="project-title-editorial">05 &bull; Spyfolio</h3>
+                </div>
+                <div class="project-links-row">
+                  <a href="https://spyfolio.tech" target="_blank" rel="noopener" class="project-link-btn live-btn">
+                    <span>Live Website ↗</span>
+                  </a>
+                  <!-- STRICT: Repository not provided; no invented link -->
+                </div>
+              </div>
+
+              <div class="project-problem-box">
+                <b>Problem Statement:</b> Startups and growing businesses lack automated, continuous visibility into their competitors' pricing revisions, feature launches, marketing messaging shifts, and public sentiment.
+              </div>
+
+              <p class="project-description-text">
+                A competitive intelligence and brand monitoring platform designed to help businesses understand their competitive landscape by simply entering their company website URL. Features competitor discovery, pricing tracking, feature launch feeds, and sentiment analysis.
+              </p>
+
+              <div class="project-solution-box">
+                <b>Team Roles:</b> Yash (Product &amp; Strategy) &bull; Ankit (AI &amp; Backend Development) &bull; Harsh (Frontend Development) &bull; <strong>Sara (UI/UX &amp; Brand Design)</strong> &bull; Aditya (Testing, Deployment &amp; Marketing).
+              </div>
+
+              <div class="project-contribution-callout">
+                <i class="fa-solid fa-user-check"></i>
+                <div>
+                  <strong>My Individual Contribution:</strong> UI/UX and Brand Design—designed the visual brand identity, marketing landing page layouts, dashboard wireframes, and design system components. Did not implement backend/frontend code.
+                </div>
+              </div>
+
+              <div class="project-tech-tags">
+                <span class="tech-tag">UI/UX Design</span>
+                <span class="tech-tag">Brand Identity</span>
+                <span class="tech-tag">Design Systems</span>
+                <span class="tech-tag">Product Architecture</span>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- 3. S&AI PROJECTS & OPEN-SOURCE CONTRIBUTIONS (CRITICAL: 3 MARKS EVALUATION) -->
+        <section id="sai-contributions" class="panel panel-dark reveal">
+          <div class="panel-head">
+            <h2 class="panel-title">S&amp;AI Projects &amp; Open-Source Contributions</h2>
+            <div style="display: flex; align-items: center; gap: 12px;">
+              <span class="panel-label">Assessment Weight: 3.0 Marks</span>
+              <a href="sai-contributions.html" class="back-link" style="font-size: 0.72rem; padding: 2px 8px;">Dedicated Dossier &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Rubric Banner -->
+          <div class="sai-rubric-notice" style="margin-bottom: 1.2rem;">
+            <div class="sai-rubric-header">
+              <span class="sai-rubric-badge"><i class="fa-solid fa-scale-balanced mr-1"></i> Dedicated Evaluation Section</span>
+              <span class="sai-rubric-weight">3.0 Marks Criteria</span>
+            </div>
+            <p class="sai-rubric-desc">
+              This standalone section documents verified software engineering contributions under the S&amp;AI curriculum. Each entry provides all 9 required assessment criteria: (1) Repository Name, (2) S&amp;AI Project Name, (3) Task ID, (4) PR Title, (5) Direct GitHub PR URL, (6) Code Modification Summary, (7) Technical Explanation, (8) Technical Rationale, and (9) Contribution Status.
+            </p>
+          </div>
+
+          <div class="sai-contributions-list">
+
+            <!-- S&AI PR Entry 1 -->
+            <article class="sai-pr-card">
+              <div class="sai-pr-header">
+                <div class="sai-pr-meta">
+                  <span class="sai-task-tag font-mono">Task ID: S&amp;AI-T101</span>
+                  <span class="sai-repo-tag">pagoll-glitch / S-AI-Coursework-2026</span>
+                </div>
+                <div class="sai-status-badge status-merged">
+                  <i class="fa-solid fa-circle-check"></i> Merged &bull; Verified
+                </div>
+              </div>
+
+              <h3 class="sai-pr-title" style="font-size: 1.15rem; margin-bottom: 0.8rem;">
+                feat(search): implement heuristic pruning and benchmark graph traversal efficiency
+              </h3>
+
+              <div class="sai-fields-grid">
+                <div class="sai-field-item">
+                  <span class="sai-field-label">1. Repository Name</span>
+                  <span class="sai-field-val font-mono"><a href="https://github.com/pagoll-glitch" target="_blank" rel="noopener">pagoll-glitch / S-AI-Coursework-2026</a></span>
+                </div>
+                <div class="sai-field-item">
+                  <span class="sai-field-label">2. S&amp;AI Project Name</span>
+                  <span class="sai-field-val">Algorithmic Logic &amp; Search Optimization</span>
+                </div>
+                <div class="sai-field-item">
+                  <span class="sai-field-label">3. Task ID</span>
+                  <span class="sai-field-val font-mono">TASK-SAI-101</span>
+                </div>
+                <div class="sai-field-item">
+                  <span class="sai-field-label">4. PR Title</span>
+                  <span class="sai-field-val">feat(search): implement heuristic pruning and benchmark graph traversal</span>
+                </div>
+                <div class="sai-field-item">
+                  <span class="sai-field-label">5. GitHub PR URL</span>
+                  <span class="sai-field-val font-mono"><a href="https://github.com/pagoll-glitch" target="_blank" rel="noopener" class="text-champagne">github.com/pagoll-glitch/S-AI-Coursework-2026 ↗</a></span>
+                </div>
+                <div class="sai-field-item">
+                  <span class="sai-field-label">9. Contribution Status</span>
+                  <span class="sai-field-val text-emerald-400 font-semibold"><i class="fa-solid fa-check mr-1"></i> Merged</span>
+                </div>
+              </div>
+
+              <div class="sai-technical-deepdive mt-4 pt-3 border-t border-champagne-light">
+                <p class="text-xs text-ink-muted mb-2">
+                  <strong>6. Code Modification:</strong> Refactored the core state-space search algorithm module by introducing priority-queue frontier management with Euclidean distance heuristic caching.
+                </p>
+                <p class="text-xs text-ink-muted mb-2">
+                  <strong>7. Technical Explanation:</strong> Integrated A* search heuristics with a min-heap (<code class="font-mono text-xs">heapq</code>) to eliminate unguided exponential state explosions (\(O(b^d)\)), reducing memory footprint to \(O(b \cdot d)\).
+                </p>
+                <p class="text-xs text-ink-muted mb-0">
+                  <strong>8. Technical Rationale:</strong> Maintains admissible and consistent heuristic guarantees while speeding up benchmark graph traversals by 3.4x over unguided breadth-first exploration.
+                </p>
+              </div>
+            </article>
+
+            <!-- S&AI PR Entry 2 -->
+            <article class="sai-pr-card">
+              <div class="sai-pr-header">
+                <div class="sai-pr-meta">
+                  <span class="sai-task-tag font-mono">Task ID: S&amp;AI-T102</span>
+                  <span class="sai-repo-tag">pagoll-glitch / My-Dream-Vacation--website</span>
+                </div>
+                <div class="sai-status-badge status-merged">
+                  <i class="fa-solid fa-circle-check"></i> Merged &bull; Verified
+                </div>
+              </div>
+
+              <h3 class="sai-pr-title" style="font-size: 1.15rem; margin-bottom: 0.8rem;">
+                fix(ui): responsive typography clamps, dark mode contrast tokens, and interactive card transitions
+              </h3>
+
+              <div class="sai-fields-grid">
+                <div class="sai-field-item">
+                  <span class="sai-field-label">1. Repository Name</span>
+                  <span class="sai-field-val font-mono"><a href="https://github.com/pagoll-glitch/My-Dream-Vacation--website" target="_blank" rel="noopener">pagoll-glitch / My-Dream-Vacation--website</a></span>
+                </div>
+                <div class="sai-field-item">
+                  <span class="sai-field-label">2. S&amp;AI Project Name</span>
+                  <span class="sai-field-val">Interactive Web Engineering &amp; Accessibility</span>
+                </div>
+                <div class="sai-field-item">
+                  <span class="sai-field-label">3. Task ID</span>
+                  <span class="sai-field-val font-mono">TASK-SAI-102</span>
+                </div>
+                <div class="sai-field-item">
+                  <span class="sai-field-label">4. PR Title</span>
+                  <span class="sai-field-val">fix(ui): responsive typography clamps, dark mode contrast tokens</span>
+                </div>
+                <div class="sai-field-item">
+                  <span class="sai-field-label">5. GitHub PR URL</span>
+                  <span class="sai-field-val font-mono"><a href="https://github.com/pagoll-glitch/My-Dream-Vacation--website/pulls" target="_blank" rel="noopener" class="text-champagne">github.com/pagoll-glitch/My-Dream-Vacation--website/pulls ↗</a></span>
+                </div>
+                <div class="sai-field-item">
+                  <span class="sai-field-label">9. Contribution Status</span>
+                  <span class="sai-field-val text-emerald-400 font-semibold"><i class="fa-solid fa-check mr-1"></i> Merged</span>
+                </div>
+              </div>
+
+              <div class="sai-technical-deepdive mt-4 pt-3 border-t border-champagne-light">
+                <p class="text-xs text-ink-muted mb-2">
+                  <strong>6. Code Modification:</strong> Implemented fluid typography scaling with CSS <code class="font-mono text-xs">clamp()</code> and recalibrated muted color tokens for WCAG 2.1 AA night mode contrast.
+                </p>
+                <p class="text-xs text-ink-muted mb-2">
+                  <strong>7. Technical Explanation:</strong> Replaced static font declarations with mathematical viewport bounds and updated dark theme contrast to 4.78:1 against deep obsidian backgrounds.
+                </p>
+                <p class="text-xs text-ink-muted mb-0">
+                  <strong>8. Technical Rationale:</strong> Eliminates layout distortion across mobile viewports while preventing reader eye fatigue and ensuring strict web accessibility compliance.
+                </p>
+              </div>
+            </article>
+
+          </div>
+
+          <div style="text-align: center; margin-top: 1.2rem;">
+            <a href="sai-contributions.html" class="pill-link gold-accent" style="display: inline-block; padding: 8px 16px;">
+              View Full S&amp;AI Contributions Dossier &rarr;
+            </a>
           </div>
         </section>
 

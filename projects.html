@@ -37,10 +37,12 @@
 
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About Me</a></li>
+        <li><a href="index.html#about">About Me</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
         <li><a href="projects.html" class="active-link">Projects</a></li>
-        <li><a href="journey.html">My Journey</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="sai-contributions.html">S&amp;AI Contributions</a></li>
+        <li><a href="index.html#education">Education</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
       </ul>
 
       <div class="nav-actions">
@@ -71,64 +73,35 @@
       <span class="case-badge-pill">Selected Works &bull; 2026</span>
       <h1 class="case-title">Code, Vision &amp; Prototypes<br><em>Crafted with Purpose.</em></h1>
       <p class="case-subtitle">
-        Every project represents a curiosity turned into reality: solving real problems with computer vision at the Smart India Hackathon,
-        demystifying tech careers for freshmen, and exploring the beauty of editorial web design.
+        Every project represents a real-world problem solved through engineering, AI models, and thoughtful design: from municipal GIS road defect detection at the Smart India Hackathon to competitive market intelligence and Parisian editorial aesthetics.
       </p>
     </header>
+
+    <!-- S&AI Assessment Monograph Callout Banner -->
+    <div style="margin: 1.5rem 0;">
+      <div class="sai-rubric-notice">
+        <div class="sai-rubric-header">
+          <span class="sai-rubric-badge"><i class="fa-solid fa-scale-balanced mr-1"></i> S&amp;AI Assessment Rubric Verification</span>
+          <span class="sai-rubric-weight">Dedicated Section &bull; 3.0 Marks</span>
+        </div>
+        <p class="sai-rubric-desc">
+          Looking for verified S&amp;AI open-source contributions and pull request documentation? Inspect our standalone assessment dossier detailing all 9 rubric criteria including technical implementation, code modifications, and rationale:
+          <a href="sai-contributions.html" class="text-champagne font-semibold hover:underline ml-1">Open S&amp;AI Open-Source Contributions Dossier &rarr;</a>
+        </p>
+      </div>
+    </div>
 
     <!-- Main Project Showcase -->
     <div class="layout-grid">
 
-      <!-- Left Column: Primary Case Studies -->
+      <!-- Left Column: Projects 1 & 2 -->
       <div class="col col-left">
 
-        <!-- PROJECT 1: PATHFINDER -->
-        <article class="panel reveal">
+        <!-- PROJECT 1: URBANPULSE AI (SIH 2026) -->
+        <article class="panel panel-rose reveal" id="urbanpulse">
           <div class="panel-head">
-            <h2 class="panel-title">01 / Flagship Web App</h2>
-            <span class="panel-label">Career Discovery &bull; PathFinder</span>
-          </div>
-
-          <div class="case-section-box" style="margin-bottom: 0;">
-            <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;">
-              <h3 style="margin-bottom: 0;">PathFinder</h3>
-              <span style="font-size: 0.76rem; font-weight: 700; color: var(--dusty-rose); letter-spacing: 0.08em; text-transform: uppercase;">
-                Interactive Assessment &bull; Roadmaps
-              </span>
-            </div>
-
-            <p style="margin-top: 10px;">
-              A student career discovery platform engineered to relieve freshman paralysis. Combines an intuitive,
-              zero-dependency self-assessment with tailored learning roadmaps for frontend engineering, AI/ML, and algorithmic systems.
-            </p>
-
-            <div class="tech-tag-row">
-              <span class="tech-tag-pill">Semantic HTML5</span>
-              <span class="tech-tag-pill">CSS Grid Architecture</span>
-              <span class="tech-tag-pill">Vanilla JavaScript ES6</span>
-              <span class="tech-tag-pill">Client-Side State</span>
-              <span class="tech-tag-pill">Responsive Design</span>
-            </div>
-
-            <div class="case-gallery-item" style="margin: 1rem 0;" onclick="location.href='project-pathfinder.html'">
-              <div style="background: #251e30; padding: 14px; border-radius: 4px; color: #fff; font-size: 0.85rem; display: flex; justify-content: space-between; align-items: center;">
-                <span>🧭 Interactive Career Discovery Engine Preview</span>
-                <span style="color: var(--champagne-gold); font-size: 0.78rem;">Click to View Case Study &rarr;</span>
-              </div>
-            </div>
-
-            <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 1.2rem;">
-              <a href="project-pathfinder.html" class="letter-btn letter-btn-primary">Open Dedicated Case Study &rarr;</a>
-              <button class="letter-btn letter-btn-secondary" onclick="openDemoModal()">Try Live Quiz Simulation</button>
-            </div>
-          </div>
-        </article>
-
-        <!-- PROJECT 2: URBANPULSE AI (SIH 2026) -->
-        <article class="panel panel-rose reveal">
-          <div class="panel-head">
-            <h2 class="panel-title">02 / Hackathon Innovation</h2>
-            <span class="panel-label">Smart India Hackathon 2026 &bull; PS ID 26124</span>
+            <h2 class="panel-title">01 / Smart India Hackathon</h2>
+            <span class="panel-label">SIH 2026 &bull; Team Rubix</span>
           </div>
 
           <div class="sih-badge-banner">
@@ -143,19 +116,35 @@
           </div>
 
           <div class="case-section-box" style="margin-bottom: 0;">
-            <h3>AI Mobile Urban Infrastructure Monitoring</h3>
-            <p>
-              Transforming everyday city buses into mobile environmental sensors. Using YOLOv8 computer vision running on edge feeds,
-              UrbanPulse AI detects potholes, cracked asphalt, and missing road dividers in real time, automatically tagging GPS coordinates
-              and streaming incidents to a centralized municipal GIS dashboard.
+            <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;">
+              <h3 style="margin-bottom: 0;">UrbanPulse AI</h3>
+              <div style="display: flex; gap: 8px;">
+                <a href="https://teamrubixurbanpulse.vercel.app/#/map" target="_blank" rel="noopener" class="pill-link gold-accent" style="font-size: 0.72rem; padding: 4px 10px;">Live Map ↗</a>
+                <a href="https://github.com/nitishsingllla-ai/urbanpulse-ai" target="_blank" rel="noopener" class="pill-link" style="font-size: 0.72rem; padding: 4px 10px;">GitHub Repo ↗</a>
+              </div>
+            </div>
+
+            <p style="margin-top: 10px; font-size: 0.88rem; color: var(--dusty-rose);">
+              <strong>Problem Statement:</strong> Municipal road safety teams struggle with delayed reporting of potholes, surface fissures, and dangerous road conditions, leading to preventable accidents and infrastructure decay.
+            </p>
+
+            <p style="margin-top: 6px;">
+              Transforming everyday city buses into mobile environmental sensors. Using YOLOv8 computer vision running on edge feeds, UrbanPulse AI detects potholes, cracked asphalt, and missing road dividers in real time, automatically tagging GPS coordinates and streaming incidents to a centralized municipal GIS dashboard.
             </p>
 
             <div class="tech-tag-row">
+              <span class="tech-tag-pill">Next.js</span>
+              <span class="tech-tag-pill">Interactive Maps (GIS)</span>
               <span class="tech-tag-pill">YOLOv8 Vision</span>
-              <span class="tech-tag-pill">FastAPI</span>
-              <span class="tech-tag-pill">PostgreSQL &amp; PostGIS</span>
-              <span class="tech-tag-pill">GPS Coordinate Tagging</span>
-              <span class="tech-tag-pill">Municipal GIS Dashboard</span>
+              <span class="tech-tag-pill">Tailwind CSS</span>
+              <span class="tech-tag-pill">Python</span>
+            </div>
+
+            <div class="project-contribution-callout" style="margin: 1rem 0;">
+              <i class="fa-solid fa-user-check"></i>
+              <div>
+                <strong>My Individual Contribution:</strong> Focused on frontend user experience and geospatial visualization—designing responsive map dashboard interfaces, custom UI marker overlays, and defect filter controls.
+              </div>
             </div>
 
             <!-- Dashboard Preview Thumbnail -->
@@ -168,57 +157,196 @@
 
             <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 1.2rem;">
               <a href="project-urbanpulse.html" class="letter-btn letter-btn-primary">Read SIH 2026 Case Study &rarr;</a>
+              <a href="https://teamrubixurbanpulse.vercel.app/#/map" target="_blank" rel="noopener" class="letter-btn letter-btn-secondary">Open Live Map Portal ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 2: SPRINGFIELD (SIH) -->
+        <article class="panel reveal" id="springfield">
+          <div class="panel-head">
+            <h2 class="panel-title">02 / Smart India Hackathon</h2>
+            <span class="panel-label">SIH Project &bull; Civic Explorer</span>
+          </div>
+
+          <div class="case-section-box" style="margin-bottom: 0;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;">
+              <h3 style="margin-bottom: 0;">Springfield</h3>
+              <div style="display: flex; gap: 8px;">
+                <a href="https://temporary-brisk-obsidian-qw0u4lf.vercel.app/explorer" target="_blank" rel="noopener" class="pill-link gold-accent" style="font-size: 0.72rem; padding: 4px 10px;">Live Explorer ↗</a>
+                <!-- STRICT: No GitHub link -->
+              </div>
+            </div>
+
+            <p style="margin-top: 10px; font-size: 0.88rem; color: var(--dusty-rose);">
+              <strong>Problem Statement:</strong> Citizens often face significant friction when discovering public civic services, municipal ward boundaries, and local amenities due to fragmented official portals.
+            </p>
+
+            <p style="margin-top: 6px;">
+              A dedicated civic explorer platform providing intuitive neighborhood resource discovery, service categorizations, and interactive neighborhood telemetry for citizens and local authorities.
+            </p>
+
+            <div class="tech-tag-row">
+              <span class="tech-tag-pill">React / Next.js</span>
+              <span class="tech-tag-pill">Civic Explorer UI</span>
+              <span class="tech-tag-pill">Tailwind CSS</span>
+              <span class="tech-tag-pill">Responsive Design</span>
+            </div>
+
+            <div class="project-contribution-callout" style="margin: 1rem 0;">
+              <i class="fa-solid fa-user-check"></i>
+              <div>
+                <strong>My Individual Contribution:</strong> Contributed to the civic explorer interface layout, responsive component hierarchies, and visual discovery workflow design.
+              </div>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 1.2rem;">
+              <a href="project-springfield.html" class="letter-btn letter-btn-primary">Open Springfield Case Study &rarr;</a>
+              <a href="https://temporary-brisk-obsidian-qw0u4lf.vercel.app/explorer" target="_blank" rel="noopener" class="letter-btn letter-btn-secondary">Launch Live Explorer ↗</a>
             </div>
           </div>
         </article>
 
       </div>
 
-      <!-- Right Column: Project 3 & The Lab -->
+      <!-- Right Column: Projects 3, 4, 5 & The Lab -->
       <div class="col col-right">
 
-        <!-- PROJECT 3: DREAM VACATION - PARIS -->
-        <article class="panel panel-lav reveal">
+        <!-- PROJECT 3: PATHFINDER -->
+        <article class="panel reveal" id="pathfinder">
           <div class="panel-head">
-            <h2 class="panel-title">03 / Creative Web Guide</h2>
-            <span class="panel-label">Editorial Travel Site &bull; Paris</span>
+            <h2 class="panel-title">03 / Hacktoberfest</h2>
+            <span class="panel-label">Career Discovery &bull; PathFinder</span>
           </div>
 
           <div class="case-section-box" style="margin-bottom: 0;">
             <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;">
-              <h3 style="margin-bottom: 0;">Dream Vacation &bull; Paris</h3>
-              <span style="font-size: 0.76rem; font-weight: 700; color: var(--dusty-rose); letter-spacing: 0.08em; text-transform: uppercase;">
-                Travel &bull; Food &bull; Monuments
-              </span>
+              <h3 style="margin-bottom: 0;">PathFinder</h3>
+              <div style="display: flex; gap: 8px;">
+                <a href="https://pathfinder-gilt-phi.vercel.app/" target="_blank" rel="noopener" class="pill-link gold-accent" style="font-size: 0.72rem; padding: 4px 10px;">Live Website ↗</a>
+                <!-- STRICT: Repository not provided yet -->
+              </div>
             </div>
 
-            <p style="margin-top: 10px;">
-              A multi-page responsive web experience celebrating the art, history, landmarks, and culinary culture of Paris.
-              Features dedicated guides to the Louvre, Arc de Triomphe, Notre-Dame, and authentic French bakery favorites including croissants and crêpes.
+            <p style="margin-top: 10px; font-size: 0.88rem; color: var(--dusty-rose);">
+              <strong>Problem Statement:</strong> Early engineering students and freshmen face decision paralysis when choosing between diverse computer science tracks (AI, Full-Stack, Systems) due to scattered learning resources.
+            </p>
+
+            <p style="margin-top: 6px;">
+              An interactive career exploration and learning navigator built during Hacktoberfest. It guides students through a diagnostic aptitude quiz to match them with suitable tech domains and curated roadmaps.
+            </p>
+
+            <div class="tech-tag-row">
+              <span class="tech-tag-pill">Semantic HTML5</span>
+              <span class="tech-tag-pill">CSS Grid Architecture</span>
+              <span class="tech-tag-pill">Vanilla JavaScript ES6</span>
+              <span class="tech-tag-pill">Interactive Quiz Engine</span>
+            </div>
+
+            <div class="project-contribution-callout" style="margin: 1rem 0;">
+              <i class="fa-solid fa-user-check"></i>
+              <div>
+                <strong>My Individual Contribution:</strong> Designed and implemented the complete frontend application, interactive quiz questionnaire logic, and responsive CSS styling.
+              </div>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 1.2rem;">
+              <a href="project-pathfinder.html" class="letter-btn letter-btn-primary">Open Dedicated Case Study &rarr;</a>
+              <button class="letter-btn letter-btn-secondary" onclick="openDemoModal()">Try Live Quiz Simulation</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 4: MY DREAM VACATION -->
+        <article class="panel panel-lav reveal" id="dream-vacation">
+          <div class="panel-head">
+            <h2 class="panel-title">04 / NIRMAAN 3.0</h2>
+            <span class="panel-label">Parisian Travel Website</span>
+          </div>
+
+          <div class="case-section-box" style="margin-bottom: 0;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;">
+              <h3 style="margin-bottom: 0;">My Dream Vacation</h3>
+              <div style="display: flex; gap: 8px;">
+                <a href="https://my-dream-vacation-website.vercel.app/" target="_blank" rel="noopener" class="pill-link gold-accent" style="font-size: 0.72rem; padding: 4px 10px;">Live Website ↗</a>
+                <a href="https://github.com/pagoll-glitch/My-Dream-Vacation--website" target="_blank" rel="noopener" class="pill-link" style="font-size: 0.72rem; padding: 4px 10px;">GitHub Repo ↗</a>
+              </div>
+            </div>
+
+            <p style="margin-top: 10px; font-size: 0.88rem; color: var(--dusty-rose);">
+              <strong>Problem Statement:</strong> Modern travel portals often look monotonous, lacking the artistic elegance and evocative editorial feel of classic travel literature and Parisian print aesthetics.
+            </p>
+
+            <p style="margin-top: 6px;">
+              A travel-themed frontend website inspired by Parisian culture and romantic travel. Features an engaging visual layout, destination showcase cards, cultural itineraries, and curated photo galleries.
             </p>
 
             <div class="tech-tag-row">
               <span class="tech-tag-pill">Multi-Page HTML5</span>
               <span class="tech-tag-pill">CSS Grid &amp; Flexbox</span>
               <span class="tech-tag-pill">Editorial Typography</span>
-              <span class="tech-tag-pill">Authentic Paris Assets</span>
-              <span class="tech-tag-pill">Responsive Art Direction</span>
+              <span class="tech-tag-pill">Responsive Design</span>
             </div>
 
-            <!-- Vacation Photo Grid -->
-            <div class="case-gallery-grid" style="grid-template-columns: 1fr 1fr; gap: 8px; margin: 1rem 0;">
-              <div class="case-gallery-item" onclick="location.href='project-dream-vacation.html'">
-                <img src="assets/vacation/eiffel.webp" alt="Eiffel Tower Paris" style="height: 130px;">
-                <div class="case-gallery-caption">Monument Guides</div>
-              </div>
-              <div class="case-gallery-item" onclick="location.href='project-dream-vacation.html'">
-                <img src="assets/vacation/french-food.jpg" alt="French bakery croissant cuisine" style="height: 130px;">
-                <div class="case-gallery-caption">French Cuisine</div>
+            <div class="project-contribution-callout" style="margin: 1rem 0;">
+              <i class="fa-solid fa-user-check"></i>
+              <div>
+                <strong>My Individual Contribution:</strong> Solo architect and developer—authored the semantic markup, designed the Parisian scrapbook visual identity, crafted responsive layout grids, and optimized asset delivery.
               </div>
             </div>
 
             <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 1.2rem;">
               <a href="project-dream-vacation.html" class="letter-btn letter-btn-primary">View Paris Travel Case Study &rarr;</a>
+              <a href="https://my-dream-vacation-website.vercel.app/" target="_blank" rel="noopener" class="letter-btn letter-btn-secondary">Visit Live Site ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 5: SPYFOLIO -->
+        <article class="panel panel-rose reveal" id="spyfolio">
+          <div class="panel-head">
+            <h2 class="panel-title">05 / CoNSTruct 2.0 Hackathon</h2>
+            <span class="panel-label">Product &times; AI Hackathon</span>
+          </div>
+
+          <div class="case-section-box" style="margin-bottom: 0;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;">
+              <h3 style="margin-bottom: 0;">Spyfolio</h3>
+              <div style="display: flex; gap: 8px;">
+                <a href="https://spyfolio.tech" target="_blank" rel="noopener" class="pill-link gold-accent" style="font-size: 0.72rem; padding: 4px 10px;">Live Website ↗</a>
+                <!-- STRICT: Repository not provided -->
+              </div>
+            </div>
+
+            <p style="margin-top: 10px; font-size: 0.88rem; color: var(--dusty-rose);">
+              <strong>Problem Statement:</strong> Startups and growing businesses lack automated, continuous visibility into their competitors' pricing revisions, feature launches, marketing messaging shifts, and public sentiment.
+            </p>
+
+            <p style="margin-top: 6px;">
+              A competitive intelligence and brand monitoring platform designed to help businesses understand their competitive landscape by simply entering their company website URL. Features competitor discovery, pricing tracking, feature launch feeds, and sentiment analysis.
+            </p>
+
+            <p style="margin-top: 6px; font-size: 0.85rem; color: var(--text-muted);">
+              <strong>Team Roles:</strong> Yash (Product &amp; Strategy) &bull; Ankit (AI &amp; Backend) &bull; Harsh (Frontend) &bull; <strong>Sara (UI/UX &amp; Brand Design)</strong> &bull; Aditya (Testing &amp; Marketing).
+            </p>
+
+            <div class="tech-tag-row">
+              <span class="tech-tag-pill">UI/UX Design</span>
+              <span class="tech-tag-pill">Brand Identity</span>
+              <span class="tech-tag-pill">Design Systems</span>
+              <span class="tech-tag-pill">Figma Wireframing</span>
+            </div>
+
+            <div class="project-contribution-callout" style="margin: 1rem 0;">
+              <i class="fa-solid fa-user-check"></i>
+              <div>
+                <strong>My Individual Contribution:</strong> UI/UX and Brand Design—designed the visual brand identity, marketing landing page layouts, dashboard wireframes, and design system components. Did not implement backend/frontend code.
+              </div>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 1.2rem;">
+              <a href="project-spyfolio.html" class="letter-btn letter-btn-primary">Open Spyfolio Case Study &rarr;</a>
+              <a href="https://spyfolio.tech" target="_blank" rel="noopener" class="letter-btn letter-btn-secondary">Visit Spyfolio.tech ↗</a>
             </div>
           </div>
         </article>

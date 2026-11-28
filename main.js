@@ -26,7 +26,7 @@
     setTheme(initialTheme, false);
 
     // Update buttons on page
-    const toggleBtns = document.querySelectorAll('.theme-toggle-btn');
+    const toggleBtns = document.querySelectorAll('.theme-toggle-btn, .theme-toggle, #theme-toggle');
     toggleBtns.forEach(btn => {
       btn.addEventListener('click', () => {
         const currentTheme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
@@ -60,6 +60,13 @@
   function updateThemeButtonIcons(icon) {
     document.querySelectorAll('.theme-toggle-btn .theme-icon').forEach(span => {
       span.textContent = icon;
+    });
+    document.querySelectorAll('#theme-toggle i, .theme-toggle i').forEach(iconEl => {
+      if (icon === '🌙') {
+        iconEl.className = 'fa-solid fa-sun';
+      } else {
+        iconEl.className = 'fa-solid fa-moon';
+      }
     });
   }
 
