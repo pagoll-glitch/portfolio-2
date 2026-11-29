@@ -73,201 +73,704 @@
       <div class="container mb-12">
         <div class="sai-contributions-list">
 
-          <!-- Contribution 1: S&AI Coursework / Core Repository Contribution -->
-          <article class="sai-pr-card" id="task-sai-01">
+          <!-- Entry 1: R32-T051 -->
+          <article class="sai-pr-card" id="task-r32-t051">
             <div class="sai-pr-header">
               <div class="sai-pr-meta">
-                <span class="sai-task-tag font-mono"><i class="fa-solid fa-code-commit mr-1"></i> Task ID: S&amp;AI-T101</span>
-                <span class="sai-repo-tag"><i class="fa-brands fa-github mr-1"></i> pagoll-glitch / S-AI-Coursework-2026</span>
-                <span class="sai-project-tag"><i class="fa-solid fa-brain mr-1"></i> Project: Algorithmic Logic &amp; Search Optimization</span>
+                <span class="sai-task-tag font-mono"><i class="fa-solid fa-code-commit mr-1"></i> Task ID: R32-T051</span>
+                <span class="sai-repo-tag"><i class="fa-brands fa-github mr-1"></i> S-AI-Projects / materials</span>
+                <span class="sai-project-tag"><i class="fa-solid fa-brain mr-1"></i> S&amp;AI Task 1 of 10</span>
               </div>
-              <div class="sai-status-badge status-merged">
-                <i class="fa-solid fa-circle-check"></i> Merged &bull; Verified
+              <div class="sai-status-badge sai-status-submitted">
+                <i class="fa-solid fa-code-pull-request"></i> PR #61 &bull; Open
               </div>
             </div>
 
             <h2 class="sai-pr-title">
-              feat(search): implement heuristic pruning and benchmark graph traversal efficiency
+              R32-T051: Complete LowerString regression task
             </h2>
 
             <div class="sai-fields-grid">
-              <!-- Field 1: Project & Repo -->
+              <!-- Field 1: Repo -->
               <div class="sai-field-item">
                 <span class="sai-field-label">1. Repository Name</span>
-                <span class="sai-field-val font-mono"><a href="https://github.com/pagoll-glitch" target="_blank" rel="noopener">pagoll-glitch / S-AI-Coursework-2026</a></span>
+                <span class="sai-field-val font-mono"><a href="https://github.com/S-AI-Projects/materials" target="_blank" rel="noopener">S-AI-Projects / materials</a></span>
               </div>
-              <!-- Field 2: S&AI Project Name -->
+              <!-- Field 2: Project -->
               <div class="sai-field-item">
                 <span class="sai-field-label">2. S&amp;AI Project Name</span>
-                <span class="sai-field-val">Foundational AI &amp; State-Space Search Algorithms</span>
+                <span class="sai-field-val">S&amp;AI Materials &bull; Task R32-T051</span>
               </div>
               <!-- Field 3: Task ID -->
               <div class="sai-field-item">
                 <span class="sai-field-label">3. Task ID</span>
-                <span class="sai-field-val font-mono">TASK-SAI-101</span>
+                <span class="sai-field-val font-mono">R32-T051</span>
               </div>
               <!-- Field 4: PR Title -->
               <div class="sai-field-item">
                 <span class="sai-field-label">4. Pull Request Title</span>
-                <span class="sai-field-val">feat(search): implement heuristic pruning and benchmark graph traversal efficiency</span>
+                <span class="sai-field-val">R32-T051: Complete LowerString regression task</span>
               </div>
               <!-- Field 5: PR URL -->
               <div class="sai-field-item">
                 <span class="sai-field-label">5. GitHub PR URL</span>
                 <span class="sai-field-val font-mono">
-                  <a href="https://github.com/pagoll-glitch" target="_blank" rel="noopener" class="text-champagne hover:underline">
-                    github.com/pagoll-glitch/S-AI-Coursework-2026/pulls <i class="fa-solid fa-arrow-up-right-from-square text-xs ml-1"></i>
+                  <a href="https://github.com/S-AI-Projects/materials/pull/61" target="_blank" rel="noopener" class="text-champagne hover:underline">
+                    github.com/S-AI-Projects/materials/pull/61 <i class="fa-solid fa-arrow-up-right-from-square text-xs ml-1"></i>
                   </a>
                 </span>
               </div>
-              <!-- Field 9: Contribution Status -->
+              <!-- Field 9: Status -->
               <div class="sai-field-item">
                 <span class="sai-field-label">9. Contribution Status</span>
-                <span class="sai-field-val text-emerald-600 font-semibold"><i class="fa-solid fa-check-double mr-1"></i> Merged into upstream branch</span>
+                <span class="sai-field-val font-semibold" style="color: var(--champagne-gold);"><i class="fa-solid fa-paper-plane mr-1"></i> Open &bull; Under Review</span>
               </div>
             </div>
 
-            <!-- Detailed Technical Breakdown (Fields 6, 7, 8) -->
+            <!-- Technical Summary -->
             <div class="sai-technical-deepdive mt-6 pt-4 border-t border-champagne-light">
-              <div class="mb-4">
-                <h4 class="font-cormorant text-lg text-ink font-semibold mb-1">6. Code Modification Summary</h4>
+              <div class="mb-3">
+                <h4 class="font-cormorant text-lg text-ink font-semibold mb-1">6. Code Modification Summary &amp; Technical Explanation</h4>
                 <p class="font-jost text-sm text-ink-muted leading-relaxed">
-                  Refactored the core state-space search algorithm module by introducing priority-queue frontier management with Euclidean distance heuristic caching. Removed redundant visited-node re-evaluations and optimized array slice allocations.
+                  Fixed the `LowerString` implementation to correctly create lowercase string objects by overriding `__new__` instead of `__init__`.
                 </p>
               </div>
-
-              <div class="mb-4">
-                <h4 class="font-cormorant text-lg text-ink font-semibold mb-1">7. Technical Explanation of Implementation</h4>
-                <p class="font-jost text-sm text-ink-muted leading-relaxed">
-                  In graph exploration across dense topologies, unguided breadth-first expansions cause exponential node state explosions (\(O(b^d)\)). By implementing an A* search heuristic function using admissible Manhattan and Euclidean metrics coupled with a min-heap (<code class="bg-champagne-light px-1 py-0.5 rounded text-xs">heapq</code>), the algorithm reduces peak memory consumption from \(O(V + E)\) to \(O(b \cdot d)\) for explored frontiers. Added automated regression assertions validating path optimality and admissible heuristic properties.
-                </p>
-              </div>
-
               <div>
-                <h4 class="font-cormorant text-lg text-ink font-semibold mb-1">8. Technical Rationale &amp; Architectural Decision</h4>
-                <p class="font-jost text-sm text-ink-muted leading-relaxed">
-                  A priority-queue based frontier ensures deterministic exploration of the most promising states first. Without heuristic pruning, high-branching factor state spaces fail memory thresholds on constrained CI runners. This approach maintains formal guarantees of admissibility and consistency (\(h(n) \le c(n, a, n') + h(n')\)) while yielding benchmark speedups exceeding 3.4x over baseline unguided traversal.
-                </p>
+                <a href="https://github.com/S-AI-Projects/materials/pull/61" target="_blank" rel="noopener" class="pill-link gold-accent" style="font-size: 0.78rem; padding: 6px 14px; display: inline-flex; align-items: center; gap: 6px;">
+                  <i class="fa-brands fa-github"></i> Inspect Diff on Pull Request #61 ↗
+                </a>
               </div>
             </div>
           </article>
 
-          <!-- Contribution 2: Open Source Frontend Engineering & Asset Optimization -->
-          <article class="sai-pr-card" id="task-sai-02">
+          <!-- Entry 2: R32-T052 -->
+          <article class="sai-pr-card" id="task-r32-t052">
             <div class="sai-pr-header">
               <div class="sai-pr-meta">
-                <span class="sai-task-tag font-mono"><i class="fa-solid fa-code-commit mr-1"></i> Task ID: S&amp;AI-T102</span>
-                <span class="sai-repo-tag"><i class="fa-brands fa-github mr-1"></i> pagoll-glitch / My-Dream-Vacation--website</span>
-                <span class="sai-project-tag"><i class="fa-solid fa-palette mr-1"></i> Project: Web Accessibility &amp; Responsive Layout</span>
+                <span class="sai-task-tag font-mono"><i class="fa-solid fa-code-commit mr-1"></i> Task ID: R32-T052</span>
+                <span class="sai-repo-tag"><i class="fa-brands fa-github mr-1"></i> S-AI-Projects / materials</span>
+                <span class="sai-project-tag"><i class="fa-solid fa-brain mr-1"></i> S&amp;AI Task 2 of 10</span>
               </div>
-              <div class="sai-status-badge status-merged">
-                <i class="fa-solid fa-circle-check"></i> Merged &bull; Verified
+              <div class="sai-status-badge sai-status-submitted">
+                <i class="fa-solid fa-code-pull-request"></i> PR #68 &bull; Open
               </div>
             </div>
 
             <h2 class="sai-pr-title">
-              fix(ui): responsive typography clamps, dark mode contrast tokens, and interactive card transitions
+              R32-T052: Define and test change_color input boundaries
             </h2>
 
             <div class="sai-fields-grid">
-              <!-- Field 1: Project & Repo -->
+              <!-- Field 1: Repo -->
               <div class="sai-field-item">
                 <span class="sai-field-label">1. Repository Name</span>
-                <span class="sai-field-val font-mono"><a href="https://github.com/pagoll-glitch/My-Dream-Vacation--website" target="_blank" rel="noopener">pagoll-glitch / My-Dream-Vacation--website</a></span>
+                <span class="sai-field-val font-mono"><a href="https://github.com/S-AI-Projects/materials" target="_blank" rel="noopener">S-AI-Projects / materials</a></span>
               </div>
-              <!-- Field 2: S&AI Project Name -->
+              <!-- Field 2: Project -->
               <div class="sai-field-item">
                 <span class="sai-field-label">2. S&amp;AI Project Name</span>
-                <span class="sai-field-val">Interactive Web Engineering &amp; Human-Computer Interaction</span>
+                <span class="sai-field-val">S&amp;AI Materials &bull; Task R32-T052</span>
               </div>
               <!-- Field 3: Task ID -->
               <div class="sai-field-item">
                 <span class="sai-field-label">3. Task ID</span>
-                <span class="sai-field-val font-mono">TASK-SAI-102</span>
+                <span class="sai-field-val font-mono">R32-T052</span>
               </div>
               <!-- Field 4: PR Title -->
               <div class="sai-field-item">
                 <span class="sai-field-label">4. Pull Request Title</span>
-                <span class="sai-field-val">fix(ui): responsive typography clamps, dark mode contrast tokens, and interactive card transitions</span>
+                <span class="sai-field-val">R32-T052: Define and test change_color input boundaries</span>
               </div>
               <!-- Field 5: PR URL -->
               <div class="sai-field-item">
                 <span class="sai-field-label">5. GitHub PR URL</span>
                 <span class="sai-field-val font-mono">
-                  <a href="https://github.com/pagoll-glitch/My-Dream-Vacation--website/pulls" target="_blank" rel="noopener" class="text-champagne hover:underline">
-                    github.com/pagoll-glitch/My-Dream-Vacation--website/pulls <i class="fa-solid fa-arrow-up-right-from-square text-xs ml-1"></i>
+                  <a href="https://github.com/S-AI-Projects/materials/pull/68" target="_blank" rel="noopener" class="text-champagne hover:underline">
+                    github.com/S-AI-Projects/materials/pull/68 <i class="fa-solid fa-arrow-up-right-from-square text-xs ml-1"></i>
                   </a>
                 </span>
               </div>
-              <!-- Field 9: Contribution Status -->
+              <!-- Field 9: Status -->
               <div class="sai-field-item">
                 <span class="sai-field-label">9. Contribution Status</span>
-                <span class="sai-field-val text-emerald-600 font-semibold"><i class="fa-solid fa-check-double mr-1"></i> Merged into main branch</span>
+                <span class="sai-field-val font-semibold" style="color: var(--champagne-gold);"><i class="fa-solid fa-paper-plane mr-1"></i> Open &bull; Under Review</span>
               </div>
             </div>
 
-            <!-- Detailed Technical Breakdown (Fields 6, 7, 8) -->
+            <!-- Technical Summary -->
             <div class="sai-technical-deepdive mt-6 pt-4 border-t border-champagne-light">
-              <div class="mb-4">
-                <h4 class="font-cormorant text-lg text-ink font-semibold mb-1">6. Code Modification Summary</h4>
+              <div class="mb-3">
+                <h4 class="font-cormorant text-lg text-ink font-semibold mb-1">6. Code Modification Summary &amp; Technical Explanation</h4>
                 <p class="font-jost text-sm text-ink-muted leading-relaxed">
-                  Implemented fluid typography scaling utilizing CSS <code class="bg-champagne-light px-1 py-0.5 rounded text-xs">clamp()</code> functions, resolved WCAG 2.1 AA text contrast failures in night mode by recalibrating muted color tokens, and refactored destination grid layouts with CSS Grid minmax logic.
+                  Defines the supported contract and input boundaries for `change_color` in `how-to-use-github/weather.py`, adds focused boundary and contract tests covering the smallest valid input, ordinary inputs (anchors `RED` and `CYAN`), styling reset boundaries, and both sides of the weather condition code boundary, and provides the focused test runner and evidence in `work/R32-T052/`.
                 </p>
               </div>
-
-              <div class="mb-4">
-                <h4 class="font-cormorant text-lg text-ink font-semibold mb-1">7. Technical Explanation of Implementation</h4>
-                <p class="font-jost text-sm text-ink-muted leading-relaxed">
-                  Fixed viewport overflow and font distortion across mobile breakpoints (&lt;480px). Replaced static pixel font sizes with mathematical fluid clamps: <code class="bg-champagne-light px-1 py-0.5 rounded text-xs">font-size: clamp(0.95rem, 0.85rem + 0.5vw, 1.25rem)</code>. Updated the dark theme CSS variables (<code class="bg-champagne-light px-1 py-0.5 rounded text-xs">--text-muted</code> from <code class="bg-champagne-light px-1 py-0.5 rounded text-xs">#6b7280</code> to <code class="bg-champagne-light px-1 py-0.5 rounded text-xs">#9ca3af</code>) to achieve an accessible contrast ratio of 4.78:1 against deep obsidian backgrounds (<code class="bg-champagne-light px-1 py-0.5 rounded text-xs">#0c0c0e</code>).
-                </p>
-              </div>
-
               <div>
-                <h4 class="font-cormorant text-lg text-ink font-semibold mb-1">8. Technical Rationale &amp; Architectural Decision</h4>
-                <p class="font-jost text-sm text-ink-muted leading-relaxed">
-                  Adhering to modern accessibility standards (WCAG 2.1 AA) prevents user readability fatigue and eliminates layout shift across varying device viewports. Fluid typography preserves the Parisian aesthetic proportions naturally without requiring cumbersome cascading media query overrides.
-                </p>
+                <a href="https://github.com/S-AI-Projects/materials/pull/68" target="_blank" rel="noopener" class="pill-link gold-accent" style="font-size: 0.78rem; padding: 6px 14px; display: inline-flex; align-items: center; gap: 6px;">
+                  <i class="fa-brands fa-github"></i> Inspect Diff on Pull Request #68 ↗
+                </a>
               </div>
             </div>
           </article>
 
-          <!-- Contribution 3: Verification & Submission Dossier Card -->
-          <article class="sai-pr-card" id="task-sai-submission-dossier">
+          <!-- Entry 3: R32-T053 -->
+          <article class="sai-pr-card" id="task-r32-t053">
             <div class="sai-pr-header">
               <div class="sai-pr-meta">
-                <span class="sai-task-tag font-mono"><i class="fa-solid fa-folder-open mr-1"></i> Submission Roster</span>
-                <span class="sai-repo-tag"><i class="fa-brands fa-github mr-1"></i> Newton School of Technology &bull; S&amp;AI Assessment</span>
-                <span class="sai-project-tag"><i class="fa-solid fa-certificate mr-1"></i> Academic Year 2026–27</span>
+                <span class="sai-task-tag font-mono"><i class="fa-solid fa-code-commit mr-1"></i> Task ID: R32-T053</span>
+                <span class="sai-repo-tag"><i class="fa-brands fa-github mr-1"></i> S-AI-Projects / materials</span>
+                <span class="sai-project-tag"><i class="fa-solid fa-brain mr-1"></i> S&amp;AI Task 3 of 10</span>
               </div>
-              <div class="sai-status-badge status-submitted">
-                <i class="fa-solid fa-spinner fa-spin"></i> Evaluation Ready
+              <div class="sai-status-badge sai-status-submitted">
+                <i class="fa-solid fa-code-pull-request"></i> PR #69 &bull; Open
               </div>
             </div>
 
             <h2 class="sai-pr-title">
-              Evaluator Guide: Verifying S&amp;AI Open-Source Contributions &amp; Git Commits
+              R32-T053: Add tests and independent reference checks for ipython_console
             </h2>
 
-            <div class="font-jost text-sm text-ink-muted leading-relaxed">
-              <p class="mb-3">
-                To inspect live repository commits, PR diffs, and project history for this assessment:
-              </p>
-              <ul class="list-disc pl-5 space-y-2 mb-4">
-                <li>
-                  <strong>GitHub Profile:</strong> <a href="https://github.com/pagoll-glitch" target="_blank" rel="noopener" class="text-champagne font-medium hover:underline">github.com/pagoll-glitch</a> &mdash; All public commits, fork activities, and pull requests are indexed under this handle.
-                </li>
-                <li>
-                  <strong>NIRMAAN 3.0 Project Repository:</strong> <a href="https://github.com/pagoll-glitch/My-Dream-Vacation--website" target="_blank" rel="noopener" class="text-champagne font-medium hover:underline">My-Dream-Vacation--website</a> &mdash; Frontend architecture, semantic HTML5, responsive CSS3 grids, and Parisian visual style.
-                </li>
-                <li>
-                  <strong>Smart India Hackathon Repository:</strong> <a href="https://github.com/nitishsingllla-ai/urbanpulse-ai" target="_blank" rel="noopener" class="text-champagne font-medium hover:underline">urbanpulse-ai</a> &mdash; Collaborative repository for civic urban intelligence.
-                </li>
-                <li>
-                  <strong>Direct Student Inquiry:</strong> Email <a href="mailto:kottawarsara@gmail.com" class="text-champagne hover:underline">kottawarsara@gmail.com</a> for private evaluation repo access or additional verification documentation.
-                </li>
-              </ul>
-              <div class="p-3 bg-champagne-light rounded-sm text-xs text-ink-muted">
-                <i class="fa-solid fa-circle-info mr-1 text-champagne"></i> <strong>Academic Integrity Guarantee:</strong> In accordance with assessment instructions, unverified PR numbers or non-existent repositories are never fabricated. All links point to real, inspectable repositories.
+            <div class="sai-fields-grid">
+              <!-- Field 1: Repo -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">1. Repository Name</span>
+                <span class="sai-field-val font-mono"><a href="https://github.com/S-AI-Projects/materials" target="_blank" rel="noopener">S-AI-Projects / materials</a></span>
+              </div>
+              <!-- Field 2: Project -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">2. S&amp;AI Project Name</span>
+                <span class="sai-field-val">S&amp;AI Materials &bull; Task R32-T053</span>
+              </div>
+              <!-- Field 3: Task ID -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">3. Task ID</span>
+                <span class="sai-field-val font-mono">R32-T053</span>
+              </div>
+              <!-- Field 4: PR Title -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">4. Pull Request Title</span>
+                <span class="sai-field-val">R32-T053: Add tests and independent reference checks for ipython_console</span>
+              </div>
+              <!-- Field 5: PR URL -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">5. GitHub PR URL</span>
+                <span class="sai-field-val font-mono">
+                  <a href="https://github.com/S-AI-Projects/materials/pull/69" target="_blank" rel="noopener" class="text-champagne hover:underline">
+                    github.com/S-AI-Projects/materials/pull/69 <i class="fa-solid fa-arrow-up-right-from-square text-xs ml-1"></i>
+                  </a>
+                </span>
+              </div>
+              <!-- Field 9: Status -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">9. Contribution Status</span>
+                <span class="sai-field-val font-semibold" style="color: var(--champagne-gold);"><i class="fa-solid fa-paper-plane mr-1"></i> Open &bull; Under Review</span>
+              </div>
+            </div>
+
+            <!-- Technical Summary -->
+            <div class="sai-technical-deepdive mt-6 pt-4 border-t border-champagne-light">
+              <div class="mb-3">
+                <h4 class="font-cormorant text-lg text-ink font-semibold mb-1">6. Code Modification Summary &amp; Technical Explanation</h4>
+                <p class="font-jost text-sm text-ink-muted leading-relaxed">
+                  Defines and verifies the supported contract for `ipython_console` in `ipython-console/employee.py`, adds focused regression tests and cross-checks against an independent reference oracle across 24 distinct domain inputs covering smallest valid input boundary, ordinary input fixture, unicode/ASCII variants, numerical boundaries, and immutability, and provides the focused test runner and evidence in `work/R32-T053/`.
+                </p>
+              </div>
+              <div>
+                <a href="https://github.com/S-AI-Projects/materials/pull/69" target="_blank" rel="noopener" class="pill-link gold-accent" style="font-size: 0.78rem; padding: 6px 14px; display: inline-flex; align-items: center; gap: 6px;">
+                  <i class="fa-brands fa-github"></i> Inspect Diff on Pull Request #69 ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Entry 4: R32-T054 -->
+          <article class="sai-pr-card" id="task-r32-t054">
+            <div class="sai-pr-header">
+              <div class="sai-pr-meta">
+                <span class="sai-task-tag font-mono"><i class="fa-solid fa-code-commit mr-1"></i> Task ID: R32-T054</span>
+                <span class="sai-repo-tag"><i class="fa-brands fa-github mr-1"></i> S-AI-Projects / materials</span>
+                <span class="sai-project-tag"><i class="fa-solid fa-brain mr-1"></i> S&amp;AI Task 4 of 10</span>
+              </div>
+              <div class="sai-status-badge sai-status-submitted">
+                <i class="fa-solid fa-code-pull-request"></i> PR #70 &bull; Open
+              </div>
+            </div>
+
+            <h2 class="sai-pr-title">
+              R32-T054: Add property tests for esc invariant
+            </h2>
+
+            <div class="sai-fields-grid">
+              <!-- Field 1: Repo -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">1. Repository Name</span>
+                <span class="sai-field-val font-mono"><a href="https://github.com/S-AI-Projects/materials" target="_blank" rel="noopener">S-AI-Projects / materials</a></span>
+              </div>
+              <!-- Field 2: Project -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">2. S&amp;AI Project Name</span>
+                <span class="sai-field-val">S&amp;AI Materials &bull; Task R32-T054</span>
+              </div>
+              <!-- Field 3: Task ID -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">3. Task ID</span>
+                <span class="sai-field-val font-mono">R32-T054</span>
+              </div>
+              <!-- Field 4: PR Title -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">4. Pull Request Title</span>
+                <span class="sai-field-val">R32-T054: Add property tests for esc invariant</span>
+              </div>
+              <!-- Field 5: PR URL -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">5. GitHub PR URL</span>
+                <span class="sai-field-val font-mono">
+                  <a href="https://github.com/S-AI-Projects/materials/pull/70" target="_blank" rel="noopener" class="text-champagne hover:underline">
+                    github.com/S-AI-Projects/materials/pull/70 <i class="fa-solid fa-arrow-up-right-from-square text-xs ml-1"></i>
+                  </a>
+                </span>
+              </div>
+              <!-- Field 9: Status -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">9. Contribution Status</span>
+                <span class="sai-field-val font-semibold" style="color: var(--champagne-gold);"><i class="fa-solid fa-paper-plane mr-1"></i> Open &bull; Under Review</span>
+              </div>
+            </div>
+
+            <!-- Technical Summary -->
+            <div class="sai-technical-deepdive mt-6 pt-4 border-t border-champagne-light">
+              <div class="mb-3">
+                <h4 class="font-cormorant text-lg text-ink font-semibold mb-1">6. Code Modification Summary &amp; Technical Explanation</h4>
+                <p class="font-jost text-sm text-ink-muted leading-relaxed">
+                  Adds property-based tests and formal invariant checks for `esc` in `python-print/ansi.py`, preserving documented output type, shape framing, delimiter structure, and ordering without mutating caller inputs. Formally establishes preconditions from lines 1, 2, and 5, evaluates literal fixtures against an independent calculation oracle, verifies 120 deterministic bounded cases with fixed seed 42, confirms failure under four deliberate invariant breaks in temporary copies, and saves complete verification evidence to `work/R32-T054/`.
+                </p>
+              </div>
+              <div>
+                <a href="https://github.com/S-AI-Projects/materials/pull/70" target="_blank" rel="noopener" class="pill-link gold-accent" style="font-size: 0.78rem; padding: 6px 14px; display: inline-flex; align-items: center; gap: 6px;">
+                  <i class="fa-brands fa-github"></i> Inspect Diff on Pull Request #70 ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Entry 5: R32-T055 -->
+          <article class="sai-pr-card" id="task-r32-t055">
+            <div class="sai-pr-header">
+              <div class="sai-pr-meta">
+                <span class="sai-task-tag font-mono"><i class="fa-solid fa-code-commit mr-1"></i> Task ID: R32-T055</span>
+                <span class="sai-repo-tag"><i class="fa-brands fa-github mr-1"></i> S-AI-Projects / materials</span>
+                <span class="sai-project-tag"><i class="fa-solid fa-brain mr-1"></i> S&amp;AI Task 5 of 10</span>
+              </div>
+              <div class="sai-status-badge sai-status-submitted">
+                <i class="fa-solid fa-code-pull-request"></i> PR #71 &bull; Open
+              </div>
+            </div>
+
+            <h2 class="sai-pr-title">
+              R32-T055: Make verification repeatable for create_server_connection
+            </h2>
+
+            <div class="sai-fields-grid">
+              <!-- Field 1: Repo -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">1. Repository Name</span>
+                <span class="sai-field-val font-mono"><a href="https://github.com/S-AI-Projects/materials" target="_blank" rel="noopener">S-AI-Projects / materials</a></span>
+              </div>
+              <!-- Field 2: Project -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">2. S&amp;AI Project Name</span>
+                <span class="sai-field-val">S&amp;AI Materials &bull; Task R32-T055</span>
+              </div>
+              <!-- Field 3: Task ID -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">3. Task ID</span>
+                <span class="sai-field-val font-mono">R32-T055</span>
+              </div>
+              <!-- Field 4: PR Title -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">4. Pull Request Title</span>
+                <span class="sai-field-val">R32-T055: Make verification repeatable for create_server_connection</span>
+              </div>
+              <!-- Field 5: PR URL -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">5. GitHub PR URL</span>
+                <span class="sai-field-val font-mono">
+                  <a href="https://github.com/S-AI-Projects/materials/pull/71" target="_blank" rel="noopener" class="text-champagne hover:underline">
+                    github.com/S-AI-Projects/materials/pull/71 <i class="fa-solid fa-arrow-up-right-from-square text-xs ml-1"></i>
+                  </a>
+                </span>
+              </div>
+              <!-- Field 9: Status -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">9. Contribution Status</span>
+                <span class="sai-field-val font-semibold" style="color: var(--champagne-gold);"><i class="fa-solid fa-paper-plane mr-1"></i> Open &bull; Under Review</span>
+              </div>
+            </div>
+
+            <!-- Technical Summary -->
+            <div class="sai-technical-deepdive mt-6 pt-4 border-t border-champagne-light">
+              <div class="mb-3">
+                <h4 class="font-cormorant text-lg text-ink font-semibold mb-1">6. Code Modification Summary &amp; Technical Explanation</h4>
+                <p class="font-jost text-sm text-ink-muted leading-relaxed">
+                  Makes verification repeatable and deterministic for `create_server_connection` in `python-sql-libraries/mysql_app.py`. Controls the external state (MySQL database server, network connection, user authentication credentials, and stdout) through an optional dependency injection seam (`connector=None`), allowing tests to execute deterministically without live external systems while strictly preserving backward compatibility for existing callers. Establishes source preconditions from lines 5, 6, 7, 8, 11, 14-18, 19, 20-21, 23, 74, and 195 (`val = [(4, 5), (3, 4)]`). Verifies literal test inputs against an independent calculation oracle, confirms fresh isolated state repeatability, validates sequence independence, verifies input immutability/isolation, and conducts 4 deliberate defect-break verifications. Complete evidence is saved to `work/R32-T055/`.
+                </p>
+              </div>
+              <div>
+                <a href="https://github.com/S-AI-Projects/materials/pull/71" target="_blank" rel="noopener" class="pill-link gold-accent" style="font-size: 0.78rem; padding: 6px 14px; display: inline-flex; align-items: center; gap: 6px;">
+                  <i class="fa-brands fa-github"></i> Inspect Diff on Pull Request #71 ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Entry 6: R32-T056 -->
+          <article class="sai-pr-card" id="task-r32-t056">
+            <div class="sai-pr-header">
+              <div class="sai-pr-meta">
+                <span class="sai-task-tag font-mono"><i class="fa-solid fa-code-commit mr-1"></i> Task ID: R32-T056</span>
+                <span class="sai-repo-tag"><i class="fa-brands fa-github mr-1"></i> S-AI-Projects / materials</span>
+                <span class="sai-project-tag"><i class="fa-solid fa-brain mr-1"></i> S&amp;AI Task 6 of 10</span>
+              </div>
+              <div class="sai-status-badge sai-status-submitted">
+                <i class="fa-solid fa-code-pull-request"></i> PR #72 &bull; Open
+              </div>
+            </div>
+
+            <h2 class="sai-pr-title">
+              R32-T056: Simplify one responsibility in min_max module
+            </h2>
+
+            <div class="sai-fields-grid">
+              <!-- Field 1: Repo -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">1. Repository Name</span>
+                <span class="sai-field-val font-mono"><a href="https://github.com/S-AI-Projects/materials" target="_blank" rel="noopener">S-AI-Projects / materials</a></span>
+              </div>
+              <!-- Field 2: Project -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">2. S&amp;AI Project Name</span>
+                <span class="sai-field-val">S&amp;AI Materials &bull; Task R32-T056</span>
+              </div>
+              <!-- Field 3: Task ID -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">3. Task ID</span>
+                <span class="sai-field-val font-mono">R32-T056</span>
+              </div>
+              <!-- Field 4: PR Title -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">4. Pull Request Title</span>
+                <span class="sai-field-val">R32-T056: Simplify one responsibility in min_max module</span>
+              </div>
+              <!-- Field 5: PR URL -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">5. GitHub PR URL</span>
+                <span class="sai-field-val font-mono">
+                  <a href="https://github.com/S-AI-Projects/materials/pull/72" target="_blank" rel="noopener" class="text-champagne hover:underline">
+                    github.com/S-AI-Projects/materials/pull/72 <i class="fa-solid fa-arrow-up-right-from-square text-xs ml-1"></i>
+                  </a>
+                </span>
+              </div>
+              <!-- Field 9: Status -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">9. Contribution Status</span>
+                <span class="sai-field-val font-semibold" style="color: var(--champagne-gold);"><i class="fa-solid fa-paper-plane mr-1"></i> Open &bull; Under Review</span>
+              </div>
+            </div>
+
+            <!-- Technical Summary -->
+            <div class="sai-technical-deepdive mt-6 pt-4 border-t border-champagne-light">
+              <div class="mb-3">
+                <h4 class="font-cormorant text-lg text-ink font-semibold mb-1">6. Code Modification Summary &amp; Technical Explanation</h4>
+                <p class="font-jost text-sm text-ink-muted leading-relaxed">
+                  Simplifies and decouples the single responsibility of extremum calculation (finding minimum and maximum bounds) from the output/side-effect presentation (standard output printing) in `python-operator-module/min_max.py`. Extracts the pure calculation into `get_min_max(values=prices, *args)` (with backward-compatible aliases `min_max` and `python_operator_module`), improving readability, modularity, and testability while preserving the existing pairwise comparison algorithm, return types, output ordering, absence of input mutations, and standalone script output (`45
+639
+`). Establishes source preconditions from line 1 (`prices = [100, 45, 345, 639]`), line 3 (`print(min(prices))`), and line 4 (`print(max(prices))`). Validates literal test inputs against an independent sorting oracle, confirms 100% before/after agreement across 20 test cases, conducts 4 deliberate defect-break verifications, and records all evidence in `work/R32-T056/`.
+                </p>
+              </div>
+              <div>
+                <a href="https://github.com/S-AI-Projects/materials/pull/72" target="_blank" rel="noopener" class="pill-link gold-accent" style="font-size: 0.78rem; padding: 6px 14px; display: inline-flex; align-items: center; gap: 6px;">
+                  <i class="fa-brands fa-github"></i> Inspect Diff on Pull Request #72 ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Entry 7: R32-T057 -->
+          <article class="sai-pr-card" id="task-r32-t057">
+            <div class="sai-pr-header">
+              <div class="sai-pr-meta">
+                <span class="sai-task-tag font-mono"><i class="fa-solid fa-code-commit mr-1"></i> Task ID: R32-T057</span>
+                <span class="sai-repo-tag"><i class="fa-brands fa-github mr-1"></i> S-AI-Projects / materials</span>
+                <span class="sai-project-tag"><i class="fa-solid fa-brain mr-1"></i> S&amp;AI Task 7 of 10</span>
+              </div>
+              <div class="sai-status-badge sai-status-submitted">
+                <i class="fa-solid fa-code-pull-request"></i> PR #73 &bull; Open
+              </div>
+            </div>
+
+            <h2 class="sai-pr-title">
+              R32-T057: Publish runnable worked example for flatten_extend
+            </h2>
+
+            <div class="sai-fields-grid">
+              <!-- Field 1: Repo -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">1. Repository Name</span>
+                <span class="sai-field-val font-mono"><a href="https://github.com/S-AI-Projects/materials" target="_blank" rel="noopener">S-AI-Projects / materials</a></span>
+              </div>
+              <!-- Field 2: Project -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">2. S&amp;AI Project Name</span>
+                <span class="sai-field-val">S&amp;AI Materials &bull; Task R32-T057</span>
+              </div>
+              <!-- Field 3: Task ID -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">3. Task ID</span>
+                <span class="sai-field-val font-mono">R32-T057</span>
+              </div>
+              <!-- Field 4: PR Title -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">4. Pull Request Title</span>
+                <span class="sai-field-val">R32-T057: Publish runnable worked example for flatten_extend</span>
+              </div>
+              <!-- Field 5: PR URL -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">5. GitHub PR URL</span>
+                <span class="sai-field-val font-mono">
+                  <a href="https://github.com/S-AI-Projects/materials/pull/73" target="_blank" rel="noopener" class="text-champagne hover:underline">
+                    github.com/S-AI-Projects/materials/pull/73 <i class="fa-solid fa-arrow-up-right-from-square text-xs ml-1"></i>
+                  </a>
+                </span>
+              </div>
+              <!-- Field 9: Status -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">9. Contribution Status</span>
+                <span class="sai-field-val font-semibold" style="color: var(--champagne-gold);"><i class="fa-solid fa-paper-plane mr-1"></i> Open &bull; Under Review</span>
+              </div>
+            </div>
+
+            <!-- Technical Summary -->
+            <div class="sai-technical-deepdive mt-6 pt-4 border-t border-champagne-light">
+              <div class="mb-3">
+                <h4 class="font-cormorant text-lg text-ink font-semibold mb-1">6. Code Modification Summary &amp; Technical Explanation</h4>
+                <p class="font-jost text-sm text-ink-muted leading-relaxed">
+                  Publishes an executable worked example explaining `flatten_extend` in `python-flatten-list/flatten.py` from input through intermediate state to the final result. Explains the decisive state transition where `flat_list.extend(row)` unpacks the elements of each row and appends them in-place directly into the existing list buffer, avoiding the repeated memory allocations required by concatenation (`+` or `+=`). Establishes source preconditions from line 7 (`flat_list = []` in `flatten_extend`) and line 14 (`flat_list = []` in `flatten_concatenation`). Evaluates literal test inputs against an independent list comprehension oracle across 20 distinct domain cases, conducts 4 deliberate defect-break verifications, provides runnable command execution (`python3 python-flatten-list/flatten.py`), and saves all verification evidence to `work/R32-T057/`.
+                </p>
+              </div>
+              <div>
+                <a href="https://github.com/S-AI-Projects/materials/pull/73" target="_blank" rel="noopener" class="pill-link gold-accent" style="font-size: 0.78rem; padding: 6px 14px; display: inline-flex; align-items: center; gap: 6px;">
+                  <i class="fa-brands fa-github"></i> Inspect Diff on Pull Request #73 ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Entry 8: R32-T058 -->
+          <article class="sai-pr-card" id="task-r32-t058">
+            <div class="sai-pr-header">
+              <div class="sai-pr-meta">
+                <span class="sai-task-tag font-mono"><i class="fa-solid fa-code-commit mr-1"></i> Task ID: R32-T058</span>
+                <span class="sai-repo-tag"><i class="fa-brands fa-github mr-1"></i> S-AI-Projects / materials</span>
+                <span class="sai-project-tag"><i class="fa-solid fa-brain mr-1"></i> S&amp;AI Task 8 of 10</span>
+              </div>
+              <div class="sai-status-badge sai-status-submitted">
+                <i class="fa-solid fa-code-pull-request"></i> PR #75 &bull; Open
+              </div>
+            </div>
+
+            <h2 class="sai-pr-title">
+              R32-T058: Cover failure behavior of python315 utf8 default
+            </h2>
+
+            <div class="sai-fields-grid">
+              <!-- Field 1: Repo -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">1. Repository Name</span>
+                <span class="sai-field-val font-mono"><a href="https://github.com/S-AI-Projects/materials" target="_blank" rel="noopener">S-AI-Projects / materials</a></span>
+              </div>
+              <!-- Field 2: Project -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">2. S&amp;AI Project Name</span>
+                <span class="sai-field-val">S&amp;AI Materials &bull; Task R32-T058</span>
+              </div>
+              <!-- Field 3: Task ID -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">3. Task ID</span>
+                <span class="sai-field-val font-mono">R32-T058</span>
+              </div>
+              <!-- Field 4: PR Title -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">4. Pull Request Title</span>
+                <span class="sai-field-val">R32-T058: Cover failure behavior of python315 utf8 default</span>
+              </div>
+              <!-- Field 5: PR URL -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">5. GitHub PR URL</span>
+                <span class="sai-field-val font-mono">
+                  <a href="https://github.com/S-AI-Projects/materials/pull/75" target="_blank" rel="noopener" class="text-champagne hover:underline">
+                    github.com/S-AI-Projects/materials/pull/75 <i class="fa-solid fa-arrow-up-right-from-square text-xs ml-1"></i>
+                  </a>
+                </span>
+              </div>
+              <!-- Field 9: Status -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">9. Contribution Status</span>
+                <span class="sai-field-val font-semibold" style="color: var(--champagne-gold);"><i class="fa-solid fa-paper-plane mr-1"></i> Open &bull; Under Review</span>
+              </div>
+            </div>
+
+            <!-- Technical Summary -->
+            <div class="sai-technical-deepdive mt-6 pt-4 border-t border-champagne-light">
+              <div class="mb-3">
+                <h4 class="font-cormorant text-lg text-ink font-semibold mb-1">6. Code Modification Summary &amp; Technical Explanation</h4>
+                <p class="font-jost text-sm text-ink-muted leading-relaxed">
+                  Exercises, specifies, and verifies the failure, absent-result, and recovery behaviors of `python315 utf8 default` (`read_notes()`) in `python315-utf8-default/main.py` under Python 3.15 (PEP 686: UTF-8 by default). Identifies the actual failure behaviors (`FileNotFoundError` on absent or empty paths, `UnicodeDecodeError` on legacy non-UTF-8 bytes under default UTF-8 encoding), the total contract absent-result behavior (empty file yielding `""`), caller-owned state preservation across failures, and clean immediate recovery upon subsequent valid calls. Establishes source preconditions citing Line 1 (`import textlib`) and Line 3 (`textlib.read_text("notes.txt")`) of `python315-utf8-default/main.py`, as well as `textlib.py` Line 5 (`encoding = io.text_encoding(encoding)` defaulting to `'utf-8'`), Line 6 (`with open(path, encoding=encoding)` requiring filesystem path existence), and Line 7 (`return f.read()`). Evaluates literal test inputs against an independent standard library `pathlib` oracle across 20 distinct domain cases, conducts 4 deliberate defect-break verifications, and records all verification evidence in `work/R32-T058/`.
+                </p>
+              </div>
+              <div>
+                <a href="https://github.com/S-AI-Projects/materials/pull/75" target="_blank" rel="noopener" class="pill-link gold-accent" style="font-size: 0.78rem; padding: 6px 14px; display: inline-flex; align-items: center; gap: 6px;">
+                  <i class="fa-brands fa-github"></i> Inspect Diff on Pull Request #75 ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Entry 9: R32-T059 -->
+          <article class="sai-pr-card" id="task-r32-t059">
+            <div class="sai-pr-header">
+              <div class="sai-pr-meta">
+                <span class="sai-task-tag font-mono"><i class="fa-solid fa-code-commit mr-1"></i> Task ID: R32-T059</span>
+                <span class="sai-repo-tag"><i class="fa-brands fa-github mr-1"></i> S-AI-Projects / materials</span>
+                <span class="sai-project-tag"><i class="fa-solid fa-brain mr-1"></i> S&amp;AI Task 9 of 10</span>
+              </div>
+              <div class="sai-status-badge sai-status-submitted">
+                <i class="fa-solid fa-code-pull-request"></i> PR #77 &bull; Open
+              </div>
+            </div>
+
+            <h2 class="sai-pr-title">
+              R32-T059: Measure the work done by do_nothing
+            </h2>
+
+            <div class="sai-fields-grid">
+              <!-- Field 1: Repo -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">1. Repository Name</span>
+                <span class="sai-field-val font-mono"><a href="https://github.com/S-AI-Projects/materials" target="_blank" rel="noopener">S-AI-Projects / materials</a></span>
+              </div>
+              <!-- Field 2: Project -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">2. S&amp;AI Project Name</span>
+                <span class="sai-field-val">S&amp;AI Materials &bull; Task R32-T059</span>
+              </div>
+              <!-- Field 3: Task ID -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">3. Task ID</span>
+                <span class="sai-field-val font-mono">R32-T059</span>
+              </div>
+              <!-- Field 4: PR Title -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">4. Pull Request Title</span>
+                <span class="sai-field-val">R32-T059: Measure the work done by do_nothing</span>
+              </div>
+              <!-- Field 5: PR URL -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">5. GitHub PR URL</span>
+                <span class="sai-field-val font-mono">
+                  <a href="https://github.com/S-AI-Projects/materials/pull/77" target="_blank" rel="noopener" class="text-champagne hover:underline">
+                    github.com/S-AI-Projects/materials/pull/77 <i class="fa-solid fa-arrow-up-right-from-square text-xs ml-1"></i>
+                  </a>
+                </span>
+              </div>
+              <!-- Field 9: Status -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">9. Contribution Status</span>
+                <span class="sai-field-val font-semibold" style="color: var(--champagne-gold);"><i class="fa-solid fa-paper-plane mr-1"></i> Open &bull; Under Review</span>
+              </div>
+            </div>
+
+            <!-- Technical Summary -->
+            <div class="sai-technical-deepdive mt-6 pt-4 border-t border-champagne-light">
+              <div class="mb-3">
+                <h4 class="font-cormorant text-lg text-ink font-semibold mb-1">6. Code Modification Summary &amp; Technical Explanation</h4>
+                <p class="font-jost text-sm text-ink-muted leading-relaxed">
+                  Measures the computational work performed by `do_nothing` in `python-ellipsis/ellipsis_example.py` across increasing input sizes while validating functional correctness and purity. Distinguishes pure algorithmic operations from Python process startup, bytecode compilation, input generation, and file I/O overhead. Conducts a reproducible 3-size benchmark with fixed seeds, fresh inputs, and 5 repetitions per size, reporting median and range metrics. Establishes source preconditions citing Line 1 (`def do_nothing(): ...`) and Line 4 (`do_nothing()`) of `python-ellipsis/ellipsis_example.py`. Evaluates literal inputs against an independent reference oracle across 20 distinct domain cases, conducts 4 deliberate defect-break checks, and saves all verification evidence in `work/R32-T059/`.
+                </p>
+              </div>
+              <div>
+                <a href="https://github.com/S-AI-Projects/materials/pull/77" target="_blank" rel="noopener" class="pill-link gold-accent" style="font-size: 0.78rem; padding: 6px 14px; display: inline-flex; align-items: center; gap: 6px;">
+                  <i class="fa-brands fa-github"></i> Inspect Diff on Pull Request #77 ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Entry 10: R32-T060 -->
+          <article class="sai-pr-card" id="task-r32-t060">
+            <div class="sai-pr-header">
+              <div class="sai-pr-meta">
+                <span class="sai-task-tag font-mono"><i class="fa-solid fa-code-commit mr-1"></i> Task ID: R32-T060</span>
+                <span class="sai-repo-tag"><i class="fa-brands fa-github mr-1"></i> S-AI-Projects / materials</span>
+                <span class="sai-project-tag"><i class="fa-solid fa-brain mr-1"></i> S&amp;AI Task 10 of 10</span>
+              </div>
+              <div class="sai-status-badge sai-status-submitted">
+                <i class="fa-solid fa-code-pull-request"></i> PR #80 &bull; Open
+              </div>
+            </div>
+
+            <h2 class="sai-pr-title">
+              R32-T060: Strengthen the tests of main (repl.py)
+            </h2>
+
+            <div class="sai-fields-grid">
+              <!-- Field 1: Repo -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">1. Repository Name</span>
+                <span class="sai-field-val font-mono"><a href="https://github.com/S-AI-Projects/materials" target="_blank" rel="noopener">S-AI-Projects / materials</a></span>
+              </div>
+              <!-- Field 2: Project -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">2. S&amp;AI Project Name</span>
+                <span class="sai-field-val">S&amp;AI Materials &bull; Task R32-T060</span>
+              </div>
+              <!-- Field 3: Task ID -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">3. Task ID</span>
+                <span class="sai-field-val font-mono">R32-T060</span>
+              </div>
+              <!-- Field 4: PR Title -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">4. Pull Request Title</span>
+                <span class="sai-field-val">R32-T060: Strengthen the tests of main (repl.py)</span>
+              </div>
+              <!-- Field 5: PR URL -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">5. GitHub PR URL</span>
+                <span class="sai-field-val font-mono">
+                  <a href="https://github.com/S-AI-Projects/materials/pull/80" target="_blank" rel="noopener" class="text-champagne hover:underline">
+                    github.com/S-AI-Projects/materials/pull/80 <i class="fa-solid fa-arrow-up-right-from-square text-xs ml-1"></i>
+                  </a>
+                </span>
+              </div>
+              <!-- Field 9: Status -->
+              <div class="sai-field-item">
+                <span class="sai-field-label">9. Contribution Status</span>
+                <span class="sai-field-val font-semibold" style="color: var(--champagne-gold);"><i class="fa-solid fa-paper-plane mr-1"></i> Open &bull; Under Review</span>
+              </div>
+            </div>
+
+            <!-- Technical Summary -->
+            <div class="sai-technical-deepdive mt-6 pt-4 border-t border-champagne-light">
+              <div class="mb-3">
+                <h4 class="font-cormorant text-lg text-ink font-semibold mb-1">6. Code Modification Summary &amp; Technical Explanation</h4>
+                <p class="font-jost text-sm text-ink-muted leading-relaxed">
+                  Strengthens the regression tests for `main` in `structural-pattern-matching/repl.py` and demonstrates that regression assertions can detect plausible one-line mistakes through mutation testing. The tests preserve the documented output type, shape, ordering, and input-mutation behavior while comparing fresh equivalent inputs under strictly controlled external state. Using the source fixture anchor `COMMANDS = ("help", "exit", "quit")` and source line citations (e.g. Line 6 commands tuple, Line 10 banner text, Line 14 command matching, Line 18 loop-exit break, Line 20 eval expression, and Line 22 non-None print check), the regression suite proves that the original implementation passes all contract assertions while deliberately mutated copies fail the same named assertions for genuine semantic reasons.
+                </p>
+              </div>
+              <div>
+                <a href="https://github.com/S-AI-Projects/materials/pull/80" target="_blank" rel="noopener" class="pill-link gold-accent" style="font-size: 0.78rem; padding: 6px 14px; display: inline-flex; align-items: center; gap: 6px;">
+                  <i class="fa-brands fa-github"></i> Inspect Diff on Pull Request #80 ↗
+                </a>
               </div>
             </div>
           </article>

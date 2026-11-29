@@ -4341,13 +4341,14 @@ button {
 
 .sai-pr-card {
   background: #ffffff;
+  color: var(--charcoal);
   border: 1.5px solid rgba(201, 172, 123, 0.45);
   border-radius: 10px;
   padding: 22px;
   box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 12px;
   position: relative;
   transition: all 0.25s ease;
 }
@@ -4360,7 +4361,64 @@ button {
 
 [data-theme="dark"] .sai-pr-card {
   background: #221a2d;
+  color: #ded7e8;
   border-color: rgba(201, 172, 123, 0.35);
+}
+
+.panel-dark .sai-pr-card {
+  color: var(--charcoal);
+}
+
+[data-theme="dark"] .panel-dark .sai-pr-card {
+  color: #ded7e8;
+}
+
+.sai-task-desc {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: #4a4055;
+  margin: 4px 0 10px 0;
+}
+
+[data-theme="dark"] .sai-task-desc {
+  color: #d8cfe2;
+}
+
+.panel-dark .sai-task-desc {
+  color: #4a4055;
+}
+
+[data-theme="dark"] .panel-dark .sai-task-desc {
+  color: #d8cfe2;
+}
+
+.sai-task-tag {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--midnight-plum);
+  background: rgba(201, 172, 123, 0.18);
+  padding: 3px 8px;
+  border-radius: 4px;
+  border: 1px solid rgba(201, 172, 123, 0.35);
+}
+
+[data-theme="dark"] .sai-task-tag {
+  color: var(--champagne-gold);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.sai-repo-tag {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.78rem;
+  color: var(--dusty-rose);
+  font-weight: 600;
+}
+
+[data-theme="dark"] .sai-repo-tag {
+  color: #bfa6d6;
 }
 
 .sai-pr-header {
