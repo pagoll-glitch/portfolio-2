@@ -170,7 +170,6 @@
         <div class="lightbox-content">
           <button class="lightbox-close" aria-label="Close image">&times;</button>
           <img src="" alt="" class="lightbox-img" id="lightboxImg">
-          <p class="lightbox-caption" id="lightboxCaption"></p>
         </div>
       `;
       document.body.appendChild(lightbox);
@@ -192,22 +191,24 @@
   }
 
   function openLightbox(src, caption) {
-    const lightbox = document.getElementById('imageLightbox');
+    const lightbox = document.getElementById('imageLightbox') || document.getElementById('lightboxOverlay');
     const imgEl = document.getElementById('lightboxImg');
     const capEl = document.getElementById('lightboxCaption');
     if (lightbox && imgEl) {
       imgEl.src = src;
-      imgEl.alt = caption;
-      if (capEl) capEl.textContent = caption;
+      imgEl.alt = caption || 'Portfolio image preview';
+      if (capEl) capEl.textContent = '';
       lightbox.classList.add('open');
+      lightbox.setAttribute('aria-hidden', 'false');
       document.body.style.overflow = 'hidden';
     }
   }
 
   function closeLightbox() {
-    const lightbox = document.getElementById('imageLightbox');
+    const lightbox = document.getElementById('imageLightbox') || document.getElementById('lightboxOverlay');
     if (lightbox) {
       lightbox.classList.remove('open');
+      lightbox.setAttribute('aria-hidden', 'true');
       document.body.style.overflow = '';
     }
   }

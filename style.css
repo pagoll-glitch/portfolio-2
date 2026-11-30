@@ -3526,12 +3526,7 @@ button {
 }
 
 .lightbox-caption {
-  margin-top: 12px;
-  color: #f8f3ec;
-  font-family: var(--font-serif);
-  font-size: 1.15rem;
-  letter-spacing: 0.04em;
-  text-align: center;
+  display: none !important;
 }
 
 .lightbox-close-btn {
@@ -4099,8 +4094,29 @@ button {
 /* ==========================================================================
    NIGHT MODE TEXT CONTRAST GUARANTEE (All text fully visible)
    ========================================================================== */
+[data-theme="dark"] .hero-positioning {
+  background: rgba(24, 18, 34, 0.9) !important;
+  border-color: rgba(201, 172, 123, 0.45) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6) !important;
+}
+
+[data-theme="dark"] .hero-positioning .quote-lead {
+  color: #fdfaf3 !important;
+}
+
 [data-theme="dark"] .hero-positioning p {
-  color: #dfd8ea !important;
+  color: #ded7e8 !important;
+}
+
+[data-theme="dark"] .demo-trigger-btn {
+  background: var(--champagne-gold) !important;
+  color: #171120 !important;
+  border: 1px solid var(--champagne-gold) !important;
+}
+
+[data-theme="dark"] .demo-trigger-btn:hover {
+  background: #fdfaf3 !important;
+  color: #171120 !important;
 }
 
 [data-theme="dark"] .lab-statement {
