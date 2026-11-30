@@ -1044,7 +1044,10 @@ button {
 }
 
 .cert-pill b {
-  display: block;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
   font-family: var(--font-serif);
   font-size: 0.95rem;
   font-weight: 700;
@@ -1052,7 +1055,8 @@ button {
   line-height: 1.2;
 }
 
-.cert-pill span {
+.cert-pill > span:not(.cert-pill-tag),
+.cert-pill-desc {
   font-size: 0.8rem;
   color: #666;
   line-height: 1.35;
@@ -1291,15 +1295,39 @@ button {
 }
 
 .cert-pill-tag {
-  display: inline-block;
-  font-size: 0.65rem;
-  font-weight: 600;
-  color: var(--champagne-gold);
-  background: rgba(42, 33, 56, 0.85);
-  padding: 1px 5px;
-  border-radius: 3px;
+  display: inline-flex !important;
+  align-items: center;
+  gap: 3px;
+  font-family: var(--font-sans);
+  font-size: 0.65rem !important;
+  font-weight: 600 !important;
+  color: #725215 !important;
+  background: rgba(201, 172, 123, 0.22) !important;
+  border: 1px solid rgba(201, 172, 123, 0.55) !important;
+  padding: 2px 7px !important;
+  border-radius: 4px !important;
   margin-left: 6px;
   vertical-align: middle;
+  line-height: 1.2 !important;
+  letter-spacing: 0.02em;
+  transition: all 0.2s ease;
+}
+
+.cert-pill:hover .cert-pill-tag {
+  background: rgba(201, 172, 123, 0.38) !important;
+  color: #553b0a !important;
+  border-color: var(--champagne-gold) !important;
+}
+
+[data-theme="dark"] .cert-pill-tag {
+  color: var(--champagne-gold) !important;
+  background: rgba(201, 172, 123, 0.16) !important;
+  border-color: rgba(201, 172, 123, 0.4) !important;
+}
+
+[data-theme="dark"] .cert-pill:hover .cert-pill-tag {
+  background: rgba(201, 172, 123, 0.28) !important;
+  color: #fcf9f2 !important;
 }
 
 @media (max-width: 768px) {
@@ -2527,7 +2555,7 @@ button {
   color: #fdfaf3;
 }
 
-[data-theme="dark"] .cert-pill span {
+[data-theme="dark"] .cert-pill > span:not(.cert-pill-tag) {
   color: #cfc6d9;
 }
 
@@ -4157,7 +4185,7 @@ button {
   color: #fdfaf3 !important;
 }
 
-[data-theme="dark"] .cert-pill span {
+[data-theme="dark"] .cert-pill > span:not(.cert-pill-tag) {
   color: #d8cfe2 !important;
 }
 
