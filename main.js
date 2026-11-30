@@ -183,7 +183,7 @@
     }
 
     // Attach click event to all zoomable images
-    document.querySelectorAll('[data-zoom], .scrap-tile img, .qual-photo img, .polaroid-img img, .project-gallery-img').forEach(img => {
+    document.querySelectorAll('[data-zoom], .scrap-tile img, .qual-photo img, .polaroid-img img, .project-gallery-img, .cert-img').forEach(img => {
       img.style.cursor = 'zoom-in';
       img.addEventListener('click', () => {
         openLightbox(img.src, img.alt || 'Portfolio image preview');
@@ -211,6 +211,10 @@
       document.body.style.overflow = '';
     }
   }
+
+  // Expose lightbox globally for interactive buttons & links
+  window.openLightbox = openLightbox;
+  window.closeLightbox = closeLightbox;
 
   // --------------------------------------------------------------------------
   // 6. EXPANDABLE JOURNEY TIMELINE
